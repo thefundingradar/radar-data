@@ -1,0 +1,1123 @@
+{
+ "updated": "2026-11-28",
+ "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
+ "calls": [
+  {
+   "id": "sa-mmm",
+   "short": "South Adriatic",
+   "name": "Interreg IPA South Adriatic: small-scale capitalisation projects (MMM)",
+   "prog": "Interreg",
+   "funder": "eu",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2026-12-21"
+   ],
+   "time": "11:59",
+   "who": {
+    "ngo": "Lead or partner (non-profit)",
+    "pub": "Lead or partner",
+    "hei": "Lead or partner (public universities)"
+   },
+   "topics": [
+    "local"
+   ],
+   "funds": "Sustainable-tourism projects that reuse a result from another Mediterranean Interreg programme.",
+   "amount": "Up to €200,000",
+   "partners": "Partners from Italy or Montenegro",
+   "area": "South Adriatic programme area (check the call)",
+   "areaOnly": true,
+   "needsAbroad": true,
+   "link": "https://southadriatic.eu/",
+   "src": "check"
+  },
+  {
+   "id": "nm-al",
+   "short": "N. Macedonia–Albania",
+   "name": "Cross-border Programme North Macedonia–Albania (IPA III), 2nd call",
+   "prog": "IPA cross-border",
+   "funder": "eu",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-01-15"
+   ],
+   "time": "12:00 Brussels time",
+   "who": {
+    "ngo": "Lead or co-applicant",
+    "pub": "Lead or co-applicant"
+   },
+   "topics": [
+    "local"
+   ],
+   "funds": "Cross-border projects between the border regions of the two countries.",
+   "amount": "€600,000 to €1,000,000 per project; €3.43M in total",
+   "partners": "A partner from North Macedonia",
+   "area": "Albanian side: Dibër, Elbasan and Korçë regions",
+   "areaOnly": true,
+   "needsAbroad": true,
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187670PROSPECTSEN",
+   "src": "official"
+  },
+  {
+   "id": "eic-acc",
+   "short": "EIC Accelerator",
+   "name": "EIC Accelerator",
+   "prog": "Horizon Europe",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-20",
+    "2027-03-17",
+    "2027-09-01",
+    "2027-11-04"
+   ],
+   "who": {
+    "sme": "Applies alone (start-ups and SMEs)"
+   },
+   "topics": [
+    "biz",
+    "res"
+   ],
+   "funds": "Breakthrough innovations close to market (TRL 6 to 8). A short proposal can be sent any time before the full proposal.",
+   "amount": "Grant up to €2.5M, plus optional equity of €1M to €10M",
+   "link": "https://eic.ec.europa.eu/eic-accelerator_en",
+   "src": "official"
+  },
+  {
+   "id": "ned",
+   "short": "NED",
+   "name": "National Endowment for Democracy (NED) grants",
+   "prog": "NED",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-27",
+    "2027-06-28"
+   ],
+   "who": {
+    "ngo": "Lead (applies directly)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Support for NGOs working on democracy, human rights, independent media, accountability and civic participation.",
+   "link": "https://www.ned.org/apply-for-grant/",
+   "src": "official"
+  },
+  {
+   "id": "v4plus",
+   "short": "Visegrad+",
+   "name": "Visegrad+ Grants",
+   "prog": "International Visegrad Fund",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-01"
+   ],
+   "who": {
+    "ngo": "Lead or partner (check the rules)",
+    "hei": "Lead or partner (check the rules)",
+    "pub": "Lead or partner (check the rules)"
+   },
+   "topics": [
+    "edu",
+    "cult",
+    "dem",
+    "local"
+   ],
+   "funds": "Projects that bring together partners from the Visegrad countries (Czechia, Hungary, Poland, Slovakia) and the Western Balkans.",
+   "partners": "Partners from Visegrad countries",
+   "needsAbroad": true,
+   "note": "Partner and budget rules change between rounds; check them on the Fund's page.",
+   "link": "https://www.visegradfund.org/apply/grants/visegrad-plus-grants/",
+   "src": "check"
+  },
+  {
+   "id": "media",
+   "short": "MEDIA",
+   "name": "Creative Europe MEDIA: games, TV and co-development",
+   "prog": "Creative Europe",
+   "funder": "eu",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-02-02",
+    "2027-02-10",
+    "2027-03-02"
+   ],
+   "who": {
+    "sme": "Applies as a company (film, TV and games)"
+   },
+   "topics": [
+    "cult",
+    "biz"
+   ],
+   "funds": "Video games and immersive content (2 Feb), TV and online content (10 Feb), and European co-development (2 Mar). Albania joined MEDIA fully in September 2025.",
+   "note": "Not open to Kosovo, which takes part only in the Culture strand.",
+   "link": "https://euagenda.eu/funding-calls/culture",
+   "src": "check"
+  },
+  {
+   "id": "jm",
+   "short": "Jean Monnet",
+   "name": "Jean Monnet Actions: modules, chairs, centres of excellence",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-03"
+   ],
+   "who": {
+    "hei": "Lead (applies directly)"
+   },
+   "topics": [
+    "edu",
+    "res"
+   ],
+   "funds": "Teaching and research on EU studies.",
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202606148",
+   "src": "official"
+  },
+  {
+   "id": "cbhe",
+   "short": "CBHE",
+   "name": "Capacity Building in Higher Education (CBHE)",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-09"
+   ],
+   "who": {
+    "hei": "Lead or partner"
+   },
+   "topics": [
+    "edu"
+   ],
+   "funds": "Multi-country projects that modernise curricula, teaching and university governance.",
+   "partners": "EU or associated-country universities, plus Western Balkan partners",
+   "needsAbroad": true,
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202606148",
+   "src": "official"
+  },
+  {
+   "id": "em",
+   "short": "Erasmus Mundus",
+   "name": "Erasmus Mundus: joint master's and design measures",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-16"
+   ],
+   "who": {
+    "hei": "Partner in an EU-led consortium"
+   },
+   "topics": [
+    "edu"
+   ],
+   "funds": "Joint master's programmes run by universities from several countries.",
+   "needsAbroad": true,
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202606148",
+   "src": "official"
+  },
+  {
+   "id": "cby",
+   "short": "Youth capacity",
+   "name": "Capacity Building in the field of Youth",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-03-02"
+   ],
+   "who": {
+    "ngo": "Lead or partner (youth organisations)",
+    "pub": "Lead or partner (public youth bodies)"
+   },
+   "topics": [
+    "youth"
+   ],
+   "funds": "Projects that strengthen youth work and youth organisations.",
+   "amount": "Up to €300,000 (80% lump sum)",
+   "partners": "At least 4 organisations: one from the EU or an associated country, two from the Western Balkans",
+   "needsAbroad": true,
+   "link": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-youth",
+   "src": "official"
+  },
+  {
+   "id": "exh",
+   "short": "Excellence Hubs",
+   "name": "Horizon Europe Excellence Hubs",
+   "prog": "Horizon Europe",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-03-04"
+   ],
+   "who": {
+    "hei": "Lead or partner",
+    "sme": "Partner",
+    "pub": "Partner (regional or national authority)"
+   },
+   "topics": [
+    "res",
+    "biz",
+    "local"
+   ],
+   "funds": "Regional innovation ecosystems linking universities, business, government and society.",
+   "needsAbroad": true,
+   "link": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-widening-participation-and-spreading-excellence/excellence-hubs_en",
+   "src": "official"
+  },
+  {
+   "id": "cbs",
+   "short": "Sport capacity",
+   "name": "Capacity Building in the field of Sport",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-03-09"
+   ],
+   "who": {
+    "ngo": "Sport organisations (check the coordinator rules)"
+   },
+   "topics": [
+    "youth"
+   ],
+   "funds": "Sport cooperation projects with partners in the Western Balkans and the EU.",
+   "needsAbroad": true,
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202606148",
+   "src": "official"
+  },
+  {
+   "id": "ka220",
+   "short": "Cooperation Partnerships",
+   "name": "Cooperation Partnerships (KA220)",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-03-09"
+   ],
+   "time": "12:00 Brussels time",
+   "who": {
+    "hei": "Partner only",
+    "ngo": "Partner only",
+    "pub": "Partner only (e.g. schools, municipalities)"
+   },
+   "topics": [
+    "edu",
+    "youth"
+   ],
+   "funds": "Joint projects on Erasmus+ priorities, coordinated by an organisation from the EU or an associated country.",
+   "partners": "Organisations from Albania or Kosovo join only where they bring essential added value",
+   "needsAbroad": true,
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202606148",
+   "src": "official"
+  },
+  {
+   "id": "cerv",
+   "short": "CERV Towns",
+   "name": "CERV Networks of Towns",
+   "prog": "CERV",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-03-17"
+   ],
+   "opens": "2027-01-17",
+   "who": {
+    "pub": "Lead or partner (municipalities)",
+    "ngo": "Partner (non-profits representing towns may coordinate)"
+   },
+   "topics": [
+    "dem",
+    "local"
+   ],
+   "funds": "Networks of towns working together on shared EU topics.",
+   "amount": "€13M call budget",
+   "needsAbroad": true,
+   "xk": "Check that Kosovo is on the call's list of eligible countries.",
+   "link": "https://commission.europa.eu/document/download/102aee1a-71f8-4253-a023-92afe71ad031_en?filename=CERV%20calls%202027%20V1-for%20publication.pdf",
+   "src": "official"
+  },
+  {
+   "id": "msca",
+   "short": "MSCA Exchanges",
+   "name": "MSCA Staff Exchanges",
+   "prog": "Horizon Europe",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-04-13"
+   ],
+   "notOpen": true,
+   "opensText": "To be confirmed",
+   "note": "The EU page says 15 April (to be confirmed); plan for 13 April.",
+   "who": {
+    "hei": "Partner",
+    "sme": "Partner"
+   },
+   "topics": [
+    "res",
+    "biz"
+   ],
+   "funds": "Short secondments of researchers and admin or technical staff between universities and companies.",
+   "partners": "At least 3 organisations",
+   "needsAbroad": true,
+   "link": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-staff-exchanges-2027",
+   "src": "official"
+  },
+  {
+   "id": "cbvet",
+   "short": "VET capacity",
+   "name": "Capacity Building in Vocational Education and Training",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-05-12"
+   ],
+   "who": {
+    "pub": "Partner (VET authorities and providers)",
+    "ngo": "Partner (if active in VET)"
+   },
+   "topics": [
+    "edu",
+    "biz"
+   ],
+   "funds": "Projects that modernise vocational education and link it to jobs.",
+   "amount": "Up to €500,000",
+   "partners": "At least 4 organisations from 3 countries; Western Balkan bodies cannot coordinate",
+   "needsAbroad": true,
+   "link": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-vet",
+   "src": "official"
+  },
+  {
+   "id": "era",
+   "short": "ERA Chairs",
+   "name": "ERA Chairs",
+   "prog": "Horizon Europe",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-09-14"
+   ],
+   "notOpen": true,
+   "opensText": "Spring 2027 (to be confirmed)",
+   "who": {
+    "hei": "Lead (host institution)"
+   },
+   "topics": [
+    "res"
+   ],
+   "funds": "Recruiting a leading researcher and team to lift research excellence.",
+   "link": "https://www.gov.pl/attachment/5bd3c799-3f1f-4e1c-a4ee-df013537203b",
+   "src": "check"
+  },
+  {
+   "id": "eicpre",
+   "short": "EIC Pre-Accelerator",
+   "name": "EIC Pre-Accelerator (Widening)",
+   "prog": "Horizon Europe",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-11-18"
+   ],
+   "opens": "2027-05-05",
+   "who": {
+    "sme": "Applies alone (deep-tech start-ups)"
+   },
+   "topics": [
+    "biz",
+    "res"
+   ],
+   "funds": "Helps early deep-tech companies in Widening countries become investor-ready.",
+   "amount": "Up to €1M per company",
+   "link": "https://www.era.gv.at/news-items/eic-pre-accelerator-supports-70-early-stage-deep-tech-companies-from-widening-countries/",
+   "src": "check"
+  },
+  {
+   "id": "culture",
+   "short": "Culture cooperation",
+   "name": "Creative Europe Culture: European Cooperation Projects",
+   "prog": "Creative Europe",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": null,
+   "opensText": "Call expected early 2027",
+   "who": {
+    "ngo": "Lead or partner",
+    "pub": "Lead or partner (cultural institutions)",
+    "sme": "Lead or partner (cultural organisations)"
+   },
+   "topics": [
+    "cult"
+   ],
+   "funds": "Cross-border cultural projects.",
+   "amount": "€61M call budget",
+   "needsAbroad": true,
+   "link": "https://www.lovguiden.dk/en/det-offentlige/eacea-uddannelse-audiovisuel-og-kultur/2026-09-30-creative-europe-2027-foerste-indkaldelser-aabnet-med-402-mio-euro",
+   "src": "check"
+  },
+  {
+   "id": "cost",
+   "short": "COST",
+   "name": "COST Actions",
+   "prog": "COST",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "hei": "Join a working group"
+   },
+   "topics": [
+    "res"
+   ],
+   "funds": "Research networks: meetings, training schools and short research visits. Albania is a full COST member.",
+   "xk": "Kosovo takes part as a Near Neighbour Country: researchers can join Actions, with costs covered, but cannot lead them.",
+   "link": "https://www.cost.eu/",
+   "src": "official"
+  },
+  {
+   "id": "eye",
+   "short": "Young Entrepreneurs",
+   "name": "Erasmus for Young Entrepreneurs",
+   "prog": "Single Market Programme",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "sme": "New or host entrepreneur"
+   },
+   "topics": [
+    "biz"
+   ],
+   "funds": "Up to six months working inside an established company abroad, with travel and living support.",
+   "xk": "Kosovo joined the Single Market Programme in 2024; check that there is a local contact point.",
+   "link": "https://single-market-economy.ec.europa.eu/smes/supporting-entrepreneurship/erasmus-young-entrepreneurs_en",
+   "src": "official"
+  },
+  {
+   "id": "xk-mk",
+   "short": "Kosovo–N. Macedonia",
+   "name": "Cross-border Programme Kosovo–North Macedonia (IPA III), 2nd call",
+   "prog": "IPA cross-border",
+   "funder": "eu",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Late 2026 or early 2027",
+   "expAt": "2026-12-20",
+   "last": "Call approved in June 2026; not yet published when we checked",
+   "amount": "€2.04M call budget",
+   "who": {
+    "ngo": "Lead or co-applicant",
+    "pub": "Lead or co-applicant"
+   },
+   "topics": [
+    "local",
+    "biz"
+   ],
+   "funds": "Cross-border projects on the environment, tourism and the local economy.",
+   "partners": "A partner from North Macedonia",
+   "area": "Kosovo side: East and South Economic Regions",
+   "areaOnly": true,
+   "needsAbroad": true,
+   "link": "https://cbc-kosovo-northmacedonia.eu/",
+   "src": "official"
+  },
+  {
+   "id": "al-xk",
+   "short": "Albania–Kosovo",
+   "name": "Cross-border Programme Albania–Kosovo (IPA III)",
+   "prog": "IPA cross-border",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "expected": "Date to be announced",
+   "expAt": "2027-09-01",
+   "last": "The last call closed in October 2025",
+   "who": {
+    "ngo": "Lead or co-applicant",
+    "pub": "Lead or co-applicant"
+   },
+   "topics": [
+    "local",
+    "cult"
+   ],
+   "funds": "Joint projects between the border regions of Albania and Kosovo, for example tourism and cultural and natural heritage.",
+   "partners": "A partner from the other side of the border",
+   "area": "Programme border regions (check the programme area)",
+   "areaOnly": true,
+   "needsAbroad": true,
+   "link": "https://eeas.europa.eu/node/455978_sq",
+   "src": "check"
+  },
+  {
+   "id": "csf-xk",
+   "short": "EU civil society Kosovo",
+   "name": "EU Office in Kosovo: Civil Society Facility and Media Programme",
+   "prog": "IPA III",
+   "funder": "eu",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-04-02",
+   "last": "The last call closed on 18 May 2026",
+   "who": {
+    "ngo": "Lead (Kosovo NGOs)"
+   },
+   "topics": [
+    "dem",
+    "cult"
+   ],
+   "funds": "Grants for civil society on diversity and inclusion, gender equality, access to justice and media.",
+   "link": "https://www.eeas.europa.eu/delegations/kosovo/civil-society-facility-and-media-programme-kosovo-thematic-programme-human-rights-and-democracy_en",
+   "src": "official"
+  },
+  {
+   "id": "matra-xk",
+   "short": "MATRA Kosovo",
+   "name": "MATRA Fund: Netherlands Embassy in Kosovo",
+   "prog": "Government of the Netherlands",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "expected": "December 2026 to January 2027",
+   "expAt": "2027-01-10",
+   "last": "The 2026 round opened on 19 December 2025 and closed on 30 January 2026",
+   "who": {
+    "ngo": "Lead (Kosovo NGOs)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Projects on the rule of law, democracy, media freedom and accountable institutions.",
+   "link": "https://www.netherlandsandyou.nl/web/kosovo/w/matra-fund-2026",
+   "src": "official"
+  },
+  {
+   "id": "matra-al",
+   "short": "MATRA Albania",
+   "name": "MATRA Programme: Netherlands Embassy in Albania",
+   "prog": "Government of the Netherlands",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "expected": "January 2027",
+   "expAt": "2027-01-15",
+   "last": "Concept notes were due on 10 February 2025 in the last call we found",
+   "who": {
+    "ngo": "Lead (NGOs)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Concept notes for projects on democracy, good governance and the rule of law.",
+   "link": "https://netherlandsandyou.nl/web/albania/news",
+   "src": "check"
+  },
+  {
+   "id": "ch-xk",
+   "short": "Swiss small grants",
+   "name": "Swiss Embassy in Kosovo: small action and small cultural grants",
+   "prog": "Government of Switzerland",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Early 2027 (about three rounds a year)",
+   "expAt": "2027-02-20",
+   "last": "Three rounds ran in 2026; the first closed on 5 March 2026",
+   "amount": "Up to €6,000",
+   "who": {
+    "ngo": "Lead (local organisations)"
+   },
+   "topics": [
+    "dem",
+    "cult"
+   ],
+   "funds": "Small, innovative civil-society and cultural projects, with attention to women and non-majority communities.",
+   "link": "https://www.eda.admin.ch/countries/kosovo/en/home/international-cooperation/projects/small-actions.html",
+   "src": "official"
+  },
+  {
+   "id": "us-al",
+   "short": "US Embassy Tirana",
+   "name": "U.S. Embassy Tirana: public diplomacy grants",
+   "prog": "U.S. Department of State",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "expected": "2027 (watch Grants.gov)",
+   "expAt": "2027-04-15",
+   "last": "The 2026 calls have closed",
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "hei": "Lead (universities)"
+   },
+   "topics": [
+    "edu",
+    "biz",
+    "cult",
+    "dem"
+   ],
+   "funds": "Projects that build ties with the United States, for example in education, entrepreneurship and culture. Calls are posted on Grants.gov.",
+   "link": "https://simpler.grants.gov/search?query=Tirana",
+   "src": "check"
+  },
+  {
+   "id": "us-xk",
+   "short": "US Embassy Pristina",
+   "name": "U.S. Embassy Pristina: public diplomacy grants",
+   "prog": "U.S. Department of State",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "expected": "2027 (watch Grants.gov)",
+   "expAt": "2027-04-15",
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "hei": "Lead (universities)"
+   },
+   "topics": [
+    "edu",
+    "biz",
+    "cult",
+    "dem"
+   ],
+   "funds": "Projects that build ties with the United States, for example in education, entrepreneurship and culture. Calls are posted on Grants.gov.",
+   "link": "https://simpler.grants.gov/search?query=Pristina",
+   "src": "check"
+  },
+  {
+   "id": "cfli-al",
+   "short": "Canada Fund Albania",
+   "name": "Canada Fund for Local Initiatives: Albania",
+   "prog": "Government of Canada",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-05-01",
+   "last": "The last round closed on 21 May 2026",
+   "who": {
+    "ngo": "Lead (local NGOs)",
+    "hei": "Lead (academic institutions)",
+    "pub": "Lead (municipalities)"
+   },
+   "topics": [
+    "dem",
+    "local"
+   ],
+   "funds": "Small local projects chosen by Canada's embassy, for example on human rights, gender equality and inclusive governance.",
+   "link": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/albania-albanie.aspx?lang=eng",
+   "src": "official"
+  },
+  {
+   "id": "cfli-xk",
+   "short": "Canada Fund Kosovo",
+   "name": "Canada Fund for Local Initiatives: Kosovo",
+   "prog": "Government of Canada",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-04-20",
+   "last": "The last round closed on 6 May 2026",
+   "amount": "CAD 30,000 to 100,000 in the 2026 round",
+   "who": {
+    "ngo": "Lead (local NGOs)",
+    "hei": "Lead (academic institutions)",
+    "pub": "Lead (municipalities)"
+   },
+   "topics": [
+    "dem",
+    "local"
+   ],
+   "funds": "Small local projects chosen by Canada's embassy, for example on human rights, gender equality and inclusive governance.",
+   "link": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/kosovo.aspx?lang=eng",
+   "src": "official"
+  },
+  {
+   "id": "ggp-al",
+   "short": "Japan GGP Albania",
+   "name": "Japan's Grant Assistance for Grassroots Human Security Projects: Albania",
+   "prog": "Government of Japan",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "expected": "Date set by the embassy each year",
+   "expAt": "2027-06-01",
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "pub": "Lead (municipalities, schools, hospitals)"
+   },
+   "topics": [
+    "local",
+    "edu"
+   ],
+   "funds": "Equipment and small building works that meet basic needs, for example in schools, health centres and communities.",
+   "note": "Applications go to the Embassy of Japan by email; see the embassy page for the current form and deadline.",
+   "link": "https://www.al.emb-japan.go.jp/itpr_ja/11_000001_00650.html",
+   "src": "official"
+  },
+  {
+   "id": "ggp-xk",
+   "short": "Japan GGP Kosovo",
+   "name": "Japan's Grant Assistance for Grassroots Human Security Projects: Kosovo",
+   "prog": "Government of Japan",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Autumn 2027",
+   "expAt": "2027-10-01",
+   "last": "Recent deadlines were around October",
+   "amount": "About €70,000 to €80,000 in recent rounds (check the ceiling)",
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "pub": "Lead (municipalities, schools, hospitals)"
+   },
+   "topics": [
+    "local",
+    "edu"
+   ],
+   "funds": "Equipment and small building works that meet basic needs, for example in schools, health centres and communities.",
+   "link": "https://www.ks.emb-japan.go.jp/itpr_en/ggp.html",
+   "src": "official"
+  },
+  {
+   "id": "gpek",
+   "short": "GPEK green fund",
+   "name": "GPEK Challenge Fund: green investments by Kosovo SMEs",
+   "prog": "Swiss and Swedish cooperation",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Rounds run until 2031",
+   "expAt": "2027-03-01",
+   "last": "The first round opened on 20 July 2026",
+   "amount": "€50,000 to €100,000, up to 70% of costs",
+   "who": {
+    "sme": "Lead (SMEs active for at least 2 years)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "Co-investment grants for SMEs making green investments, with at least 30% co-financing in cash.",
+   "link": "https://www.helvetas.org/en/eastern-europe/kosovo/what-we-do/our-current-projects/kosovo-gpek",
+   "src": "official"
+  },
+  {
+   "id": "ryco",
+   "short": "RYCO",
+   "name": "RYCO: regional youth exchange projects",
+   "prog": "Regional Youth Cooperation Office",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "expected": "Early 2027",
+   "expAt": "2027-01-20",
+   "last": "The 7th call closed on 13 February 2026",
+   "who": {
+    "ngo": "Lead or partner (CSOs)"
+   },
+   "topics": [
+    "youth",
+    "edu"
+   ],
+   "funds": "Youth exchanges and cooperation projects across the Western Balkans.",
+   "partners": "Partners from at least two other Western Balkan economies",
+   "needsAbroad": true,
+   "link": "https://www.rycowb.org/",
+   "src": "official"
+  },
+  {
+   "id": "wbf",
+   "short": "Western Balkans Fund",
+   "name": "Western Balkans Fund: regional call for proposals",
+   "prog": "Western Balkans Fund",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-04-15",
+   "last": "The 8th call opened in April 2026",
+   "who": {
+    "ngo": "Lead or partner (CSOs)"
+   },
+   "topics": [
+    "cult",
+    "edu",
+    "local",
+    "youth"
+   ],
+   "funds": "Regional projects in culture, education, sustainable development and cross-border cooperation.",
+   "partners": "Partners from other Western Balkan economies",
+   "needsAbroad": true,
+   "link": "https://westernbalkansfund.org/",
+   "src": "official"
+  },
+  {
+   "id": "unmik",
+   "short": "UNMIK trust building",
+   "name": "UNMIK Community Trust Building projects",
+   "prog": "UN Mission in Kosovo",
+   "funder": "un",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-03-15",
+   "last": "The 2026–2027 call closed on 14 April 2026",
+   "who": {
+    "ngo": "Lead (NGOs)"
+   },
+   "topics": [
+    "dem",
+    "youth",
+    "local"
+   ],
+   "funds": "Projects that build trust between communities in Kosovo.",
+   "link": "https://unmik.unmissions.org/en/node/134332",
+   "src": "official"
+  },
+  {
+   "id": "sgp-al",
+   "short": "GEF Small Grants",
+   "name": "GEF Small Grants Programme Albania",
+   "prog": "UNDP and the Global Environment Facility",
+   "funder": "un",
+   "countries": [
+    "AL"
+   ],
+   "expected": "2027",
+   "expAt": "2027-07-15",
+   "last": "The 2026 call closed on 28 August 2026",
+   "amount": "Up to US$75,000 in the 2026 call",
+   "who": {
+    "ngo": "Lead (CSOs registered for at least 5 years)"
+   },
+   "topics": [
+    "local"
+   ],
+   "funds": "Community projects on biodiversity, climate resilience and the management of land and water.",
+   "link": "https://www.undp.org/albania/news/open-call-project-proposals-small-grants-under-operational-phase-eight-op8-gef-small-grants-programme",
+   "src": "official"
+  },
+  {
+   "id": "akkshi",
+   "short": "AKKSHI",
+   "name": "AKKSHI national research programmes (PKKZH, PTI, PIKSH)",
+   "prog": "AKKSHI, Albania",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "expected": "January 2027",
+   "expAt": "2027-01-20",
+   "last": "The 2026 calls opened on 20 January 2026",
+   "who": {
+    "hei": "Lead (universities and research institutes)"
+   },
+   "topics": [
+    "res"
+   ],
+   "funds": "National funding for research and development projects (PKKZH), technology and innovation projects (PTI) and research infrastructure (PIKSH).",
+   "link": "https://nasri.gov.al/njoftime/",
+   "src": "official"
+  },
+  {
+   "id": "i4a",
+   "short": "Innovation4Albania",
+   "name": "Innovation4Albania Grant: start-ups and support organisations",
+   "prog": "Ministry of Economy and Innovation, Albania",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "expected": "2027",
+   "expAt": "2027-03-01",
+   "last": "Grant 2026 received a record 1,219 applications",
+   "who": {
+    "sme": "Lead (start-ups, incubators and accelerators)"
+   },
+   "topics": [
+    "biz"
+   ],
+   "funds": "Grants for start-ups at early and growth stage, and for the organisations that support them. Green and digital ideas had priority in 2026.",
+   "link": "https://mia.gov.al/?p=26508",
+   "src": "check"
+  },
+  {
+   "id": "aida",
+   "short": "AIDA grants",
+   "name": "AIDA grant schemes for micro, small and medium enterprises",
+   "prog": "AIDA, Albania",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "expected": "2027",
+   "expAt": "2027-04-01",
+   "who": {
+    "sme": "Lead (registered MSMEs)"
+   },
+   "topics": [
+    "biz"
+   ],
+   "funds": "State grants for competitiveness, innovation, crafts and women entrepreneurs. AIDA also lists other donors' calls on its Access to Finance platform.",
+   "link": "https://aida-smefinance.gov.al/",
+   "src": "check"
+  },
+  {
+   "id": "kiesa",
+   "short": "KIESA grants",
+   "name": "KIESA grant schemes for micro, small and medium enterprises",
+   "prog": "KIESA, Kosovo",
+   "funder": "nat",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-03-20",
+   "last": "Several calls ran in 2026, for example ICT innovation and creative industries",
+   "who": {
+    "sme": "Lead (Kosovo MSMEs and start-ups)"
+   },
+   "topics": [
+    "biz"
+   ],
+   "funds": "Several grant schemes each year, for example ICT innovation, creative industries, product certification and machinery. Applications go through e-Kosova.",
+   "link": "https://kiesa.rks-gov.net/",
+   "src": "official"
+  },
+  {
+   "id": "ngo-xk",
+   "short": "Kosovo NGO funding",
+   "name": "Kosovo public funding for NGOs (annual plan of all ministries)",
+   "prog": "Government of Kosovo",
+   "funder": "nat",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-03-10",
+   "last": "The 2026 plan was published in March 2026",
+   "who": {
+    "ngo": "Lead (Kosovo NGOs)"
+   },
+   "topics": [
+    "dem",
+    "youth",
+    "cult",
+    "local",
+    "edu"
+   ],
+   "funds": "One annual plan lists the public calls for NGOs from the Prime Minister's Office and the ministries, with budgets and dates.",
+   "link": "https://ojqfinancime.rks-gov.net/",
+   "src": "official"
+  },
+  {
+   "id": "mes-xk",
+   "short": "Kosovo research grants",
+   "name": "Kosovo Ministry of Education and Science: small scientific projects",
+   "prog": "Ministry of Education and Science, Kosovo",
+   "funder": "nat",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-05-01",
+   "last": "The 2026 call was published in May 2026",
+   "who": {
+    "hei": "Lead (researchers at Kosovo institutions)"
+   },
+   "topics": [
+    "res"
+   ],
+   "funds": "Small national grants for research projects. The ministry also runs calls for publications, short mobility and doctoral support.",
+   "link": "https://mash.rks-gov.net/",
+   "src": "check"
+  }
+ ]
+}
