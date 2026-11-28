@@ -196,6 +196,8 @@ def build(res):
             mloc = LOCAL.search(title + " " + desc[:400])
             if mloc:
                 el, eln = "no", "Limited to organisations in one country: " + mloc.group(0) + "."
+            elif re.search(r"[őűčšžłąęřěůťňźżćńşğıăâîș]", title, re.I):
+                el, eln = "no", "Call published in a national language; likely limited to one country."
             rec = {
                 "id": key, "t": title.strip(), "c": ident, "p": code, "cs": True, "pr": project,
                 "a": areas, "s": status or "open", "o": day(first(m, "startDate")), "d": deadlines, "two": False,
