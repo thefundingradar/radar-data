@@ -86,6 +86,15 @@ TEXT_AREAS = [
 ]
 SKIP = re.compile(r"CANCELLED", re.I)
 
+# Calls clearly limited to one country or to other world regions (so not open to Albania / Kosovo)
+COUNTRIES = ("Austria|Belgium|Bulgaria|Croatia|Cyprus|Czechia|Czech Republic|Denmark|Estonia|Finland|France|Germany|Greece|Hungary|"
+             "Ireland|Italy|Latvia|Lithuania|Luxembourg|Malta|Netherlands|Poland|Portugal|Romania|Slovakia|Slovenia|Spain|Sweden|"
+             "Norway|Iceland|Ukraine|Moldova|Georgia|Armenia|Türkiye|Turkey|Serbia|Montenegro|North Macedonia|Bosnia")
+ADJ = ("Austrian|Belgian|Bulgarian|Croatian|Cypriot|Czech|Danish|Estonian|Finnish|French|German|Greek|Hungarian|Irish|Italian|"
+       "Latvian|Lithuanian|Maltese|Dutch|Polish|Portuguese|Romanian|Slovak|Slovenian|Spanish|Swedish|Norwegian|Ukrainian|Serbian")
+LOCAL = re.compile(rf"(registered|established|based|located) in ({COUNTRIES})\b|\b({ADJ}) (companies|SMEs|start-?ups|enterprises|seas|cybersecurity)", re.I)
+OTHER_REGION = re.compile(r"in (Neighbou?rhood East|South(ern)? Mediterranean|Sub-Saharan Africa|Latin America|Asia|Pacific|Central Asia)", re.I)
+
 
 def form(fields):
     boundary = uuid.uuid4().hex
@@ -183,12 +192,16 @@ def build(res):
             if is_eit and "eit" not in areas:
                 areas.insert(0, "eit")
             budget = first(m, "budget")
+            el, eln = CASCADE_ELIG
+            mloc = LOCAL.search(title + " " + desc[:400])
+            if mloc:
+                el, eln = "no", "Limited to organisations in one country: " + mloc.group(0) + "."
             rec = {
                 "id": key, "t": title.strip(), "c": ident, "p": code, "cs": True, "pr": project,
                 "a": areas, "s": status or "open", "o": day(first(m, "startDate")), "d": deadlines, "two": False,
                 "toa": "Open call", "dest": text(first(m, "projectName"), 140), "x": desc, "k": [],
                 "min": None, "max": None, "n": None, "bud": int(float(budget)) if budget and budget.replace(".", "").isdigit() else None,
-                "r": False, "el": CASCADE_ELIG[0], "eln": CASCADE_ELIG[1], "u": url,
+                "r": False, "el": el, "eln": eln, "u": url,
             }
             items[key] = rec
             continue
@@ -212,6 +225,8 @@ def build(res):
             el, eln = "partly", "MEDIA strand: open to Albania, not to Kosovo."
         if code == "EuropeAid" and ident.endswith("/Multi"):
             el, eln = "check", "Multi-country external action call; check whether Albania or Kosovo is included."
+        if OTHER_REGION.search(title):
+            el, eln = "no", "This call is for another world region."
         if code == "DIGITAL" and re.search(r"CYBER|ECCC", ident):
             el, eln = "check", "Cybersecurity topic: participation of associated countries may be limited."
         lo = hi = grants = None
