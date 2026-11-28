@@ -92,7 +92,7 @@ COUNTRIES = ("Austria|Belgium|Bulgaria|Croatia|Cyprus|Czechia|Czech Republic|Den
              "Norway|Iceland|Ukraine|Moldova|Georgia|Armenia|Türkiye|Turkey|Serbia|Montenegro|North Macedonia|Bosnia")
 ADJ = ("Austrian|Belgian|Bulgarian|Croatian|Cypriot|Czech|Danish|Estonian|Finnish|French|German|Greek|Hungarian|Irish|Italian|"
        "Latvian|Lithuanian|Maltese|Dutch|Polish|Portuguese|Romanian|Slovak|Slovenian|Spanish|Swedish|Norwegian|Ukrainian|Serbian")
-LOCAL = re.compile(rf"(registered|established|based|located) in ({COUNTRIES})\b|\b({ADJ}) (companies|SMEs|start-?ups|enterprises|seas|cybersecurity)", re.I)
+LOCAL = re.compile(rf"(registered|established|based|located) in ({COUNTRIES})\b|\b({ADJ})( and ({ADJ}))? (companies|SMEs|start-?ups|enterprises|seas|cybersecurity|organisations|organizations|CSOs|SCOs|NGOs|municipalities|regions)", re.I)
 OTHER_REGION = re.compile(r"in (Neighbou?rhood East|South(ern)? Mediterranean|Sub-Saharan Africa|Latin America|Asia|Pacific|Central Asia)", re.I)
 
 
