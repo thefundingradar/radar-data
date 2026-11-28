@@ -125,7 +125,7 @@ def topic(res):
     for pat, name in ID_AREAS:
         if re.search(pat, ident) and name not in areas:
             areas.append(name)
-    words = " ".join([first(m, "title"), first(m, "destinationDescription"), text(first(m, "descriptionByte"), 1500)])
+    words = " ".join([first(m, "title"), first(m, "destinationDescription")])
     for pat, name in TEXT_AREAS:
         if re.search(pat, words, re.I) and name not in areas:
             areas.append(name)
