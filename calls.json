@@ -1,7 +1,112 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
+  {
+   "id": "bg-al",
+   "short": "Bulgarian aid Albania",
+   "name": "Bulgarian development aid: projects in Albania starting in 2027",
+   "prog": "Government of Bulgaria",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2026-12-01"
+   ],
+   "time": "17:00 Tirana time",
+   "who": {
+    "pub": "Lead (public bodies, municipalities, schools, health and social institutions)",
+    "ngo": "Lead (local and international NGOs)"
+   },
+   "topics": [
+    "local",
+    "edu",
+    "biz"
+   ],
+   "funds": "Projects on administrative capacity for EU accession, education, vocational skills and social services, and local economic development.",
+   "amount": "€10,000 minimum; up to €75,000 for goods or services, €150,000 for works",
+   "note": "Applications go to the Bulgarian Embassy in Tirana by email. Joint work with Bulgarian institutions gets priority.",
+   "link": "https://mfa.bg/en/embassies/albania/news/49490",
+   "src": "official"
+  },
+  {
+   "id": "bg-xk",
+   "short": "Bulgarian aid Kosovo",
+   "name": "Bulgarian development aid: call for proposals 2027 in Kosovo",
+   "prog": "Government of Bulgaria",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "dates": [
+    "2026-12-01"
+   ],
+   "who": {
+    "pub": "Lead (public bodies, municipalities, schools, health and social institutions)",
+    "ngo": "Lead (local and international NGOs)"
+   },
+   "topics": [
+    "biz",
+    "edu"
+   ],
+   "funds": "Projects on economic growth and entrepreneurship, and on better education, for example equipping classrooms and renovating schools.",
+   "amount": "€10,000 minimum; up to €75,000 for goods or services, €150,000 for works",
+   "note": "Applications go to the Bulgarian Embassy in Pristina by email, as a Word file plus a signed PDF.",
+   "link": "https://www.mfa.bg/en/embassies/kosovo/news/49533",
+   "src": "official"
+  },
+  {
+   "id": "idea-al",
+   "short": "STEP-EU grants",
+   "name": "STEP-EU: grants for CSOs on the Albanian Parliament and EU integration",
+   "prog": "EU-funded project (International IDEA)",
+   "funder": "eu",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2026-12-10"
+   ],
+   "time": "23:59 CET",
+   "who": {
+    "ngo": "Lead or partner (Albanian NGOs registered for at least 3 years)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "CSO and media work on the Parliament's role in EU accession: research and monitoring, citizen participation, and media reporting.",
+   "amount": "€50,000 to €75,000 for consortia; €10,000 to €20,000 for single organisations outside Tirana",
+   "partners": "Consortia need at least one more Albanian NGO, holding at least 30% of the budget",
+   "note": "Each organisation can join only one application. Applications by email.",
+   "link": "https://www.idea.int/procurement-and-tenders",
+   "src": "official"
+  },
+  {
+   "id": "uk-fsp-xk",
+   "short": "UK peacebuilding Kosovo",
+   "name": "UK Foundations for Stability Programme: call for proposals in Kosovo",
+   "prog": "UK Government (FCDO)",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "dates": [
+    "2026-12-14"
+   ],
+   "time": "17:00 CET",
+   "who": {
+    "ngo": "Lead (not-for-profit organisations, alone or in a consortium)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "A two-year peacebuilding programme, mainly in Kosovo, on peaceful coexistence, dealing with the past and Kosovo–Serbia normalisation.",
+   "amount": "£2.7M to £3.25M in total (indicative)",
+   "note": "Only not-for-profit organisations can bid. Applications by email; the programme runs from January 2027 to March 2029.",
+   "link": "https://www.gov.uk/government/news/foundations-for-stability-programme-call-for-proposals-kosovo",
+   "src": "official"
+  },
   {
    "id": "sa-mmm",
    "short": "South Adriatic",
@@ -14,9 +119,9 @@
    "dates": [
     "2026-12-21"
    ],
-   "time": "11:59",
+   "time": "11:59 AM",
    "who": {
-    "ngo": "Lead or partner (non-profit)",
+    "ngo": "Lead or partner (non-profits active for at least 12 months)",
     "pub": "Lead or partner",
     "hei": "Lead or partner (public universities)"
    },
@@ -24,11 +129,11 @@
     "local"
    ],
    "funds": "Sustainable-tourism projects that reuse a result from another Mediterranean Interreg programme.",
-   "amount": "Up to €200,000",
-   "partners": "Partners from Italy or Montenegro",
-   "area": "South Adriatic programme area (check the call)",
-   "areaOnly": true,
+   "amount": "Up to €200,000 per project; €1.03M call budget. Albanian partners cover 15% of their costs",
+   "partners": "Up to 4 partners from at least two of Italy, Albania and Montenegro; at least one must be from Italy",
+   "area": "All of Albania and Montenegro, plus Puglia and Molise in Italy",
    "needsAbroad": true,
+   "note": "The call closes 90 days after it was published (21 September 2026). By that count the last day may be 19 December; check the date on the programme site and apply early.",
    "link": "https://southadriatic.eu/",
    "src": "check"
   },
@@ -90,6 +195,105 @@
    "src": "official"
   },
   {
+   "id": "eitcc-cpd",
+   "short": "EIT CC courses",
+   "name": "EIT Culture & Creativity: CPD courses on creative entrepreneurship",
+   "prog": "EIT Culture & Creativity",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-25"
+   ],
+   "opens": "2026-11-25",
+   "time": "17:00 CET",
+   "who": {
+    "hei": "Lead (universities, VET and accredited training providers)",
+    "sme": "Partner (at least one company)",
+    "ngo": "Partner (research or cultural organisations)"
+   },
+   "topics": [
+    "edu",
+    "cult",
+    "biz"
+   ],
+   "funds": "EIT-labelled professional courses in entrepreneurship for architecture, fashion and audiovisual media.",
+   "amount": "Up to €275,000 per project (85% funding)",
+   "partners": "2 to 4 partners from at least 2 countries; at least one from an EIT RIS country (Albania counts)",
+   "needsAbroad": true,
+   "xk": "Kosovo is not on the EIT RIS list; check with EIT Culture & Creativity that Kosovo applicants are eligible.",
+   "link": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/continuous-professional-development-cpd-courses-creative-0",
+   "src": "official"
+  },
+  {
+   "id": "eitcc-sch",
+   "short": "EIT CC seasonal schools",
+   "name": "EIT Culture & Creativity: seasonal schools in creative entrepreneurship",
+   "prog": "EIT Culture & Creativity",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-25"
+   ],
+   "opens": "2026-11-25",
+   "time": "17:00 CET",
+   "who": {
+    "hei": "Lead (universities, VET and accredited training providers)",
+    "sme": "Partner (company, SME or start-up)",
+    "ngo": "Partner (optional: NGO or cultural body)"
+   },
+   "topics": [
+    "edu",
+    "cult",
+    "biz"
+   ],
+   "funds": "Summer or winter schools of 1 to 4 weeks for bachelor students on entrepreneurship in the creative sectors.",
+   "amount": "Up to €200,000 per project (80% funding)",
+   "partners": "2 to 3 partners",
+   "xk": "Kosovo is not on the EIT RIS list; check with EIT Culture & Creativity that Kosovo applicants are eligible.",
+   "link": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/seasonal-schools-creative-entrepreneurship",
+   "src": "official"
+  },
+  {
+   "id": "eitcc-res",
+   "short": "EIT CC Resilience Roadmaps",
+   "name": "EIT Culture & Creativity: Resilience Roadmaps",
+   "prog": "EIT Culture & Creativity",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-25"
+   ],
+   "opens": "2026-11-25",
+   "time": "17:00 CET",
+   "who": {
+    "ngo": "Lead (cultural or creative organisations)",
+    "sme": "Lead or partner (cultural or creative businesses)",
+    "pub": "Partner (at least one public authority)",
+    "hei": "Partner"
+   },
+   "topics": [
+    "cult",
+    "local",
+    "dem"
+   ],
+   "funds": "18-month local pilots where a community co-designs a resilience roadmap on climate justice, community cohesion or fairness between generations.",
+   "amount": "Up to €127,500 per project (up to 100% funding)",
+   "partners": "2 to 4 partners, including a public authority",
+   "xk": "Kosovo is not on the EIT RIS list; check with EIT Culture & Creativity that Kosovo applicants are eligible.",
+   "note": "One part of the call page says 27 January; plan for 25 January.",
+   "link": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
+   "src": "official"
+  },
+  {
    "id": "ned",
    "short": "NED",
    "name": "National Endowment for Democracy (NED) grants",
@@ -114,6 +318,32 @@
    "src": "official"
   },
   {
+   "id": "gpek",
+   "short": "GPEK green fund",
+   "name": "GPEK Challenge Fund: green investments by Kosovo SMEs",
+   "prog": "Swiss and Swedish cooperation",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": "16:00 CET",
+   "who": {
+    "sme": "Lead (SMEs active for at least 2 years)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "Co-investment grants for SMEs making green investments, with at least 30% co-financing in cash.",
+   "amount": "€50,000 to €100,000, up to 70% of costs",
+   "note": "Expressions of interest are reviewed as they arrive, so apply early. More calls are planned from 2027 onwards.",
+   "link": "https://www.helvetas.org/Publications-PDFs/Eastern-Europe-Caucasus/Kosovo/GPEK/Challenge-fund/English/Call%20for%20Proposals_GPEK.pdf",
+   "src": "official"
+  },
+  {
    "id": "v4plus",
    "short": "Visegrad+",
    "name": "Visegrad+ Grants",
@@ -126,6 +356,8 @@
    "dates": [
     "2027-02-01"
    ],
+   "opens": "2027-01-01",
+   "time": "12:00 (noon)",
    "who": {
     "ngo": "Lead or partner (check the rules)",
     "hei": "Lead or partner (check the rules)",
@@ -138,11 +370,12 @@
     "local"
    ],
    "funds": "Projects that bring together partners from the Visegrad countries (Czechia, Hungary, Poland, Slovakia) and the Western Balkans.",
-   "partners": "Partners from Visegrad countries",
+   "amount": "Up to 100% of costs; projects last up to 18 months",
+   "partners": "Usually three partners from Visegrad countries plus one from the Western Balkans",
    "needsAbroad": true,
-   "note": "Partner and budget rules change between rounds; check them on the Fund's page.",
-   "link": "https://www.visegradfund.org/apply/grants/visegrad-plus-grants/",
-   "src": "check"
+   "note": "Registration opens at noon on 1 January. If the lead is from the Western Balkans, two Visegrad partners are enough when a second Western Balkan or Eastern Partnership partner joins.",
+   "link": "https://visegradfund.org/visegrad-plus-grants-apply",
+   "src": "official"
   },
   {
    "id": "media",
@@ -156,8 +389,10 @@
    "dates": [
     "2027-02-02",
     "2027-02-10",
-    "2027-03-02"
+    "2027-03-02",
+    "2027-09-15"
    ],
+   "time": "17:00 Brussels time",
    "who": {
     "sme": "Applies as a company (film, TV and games)"
    },
@@ -165,10 +400,10 @@
     "cult",
     "biz"
    ],
-   "funds": "Video games and immersive content (2 Feb), TV and online content (10 Feb), and European co-development (2 Mar). Albania joined MEDIA fully in September 2025.",
+   "funds": "Video games and immersive content (2 Feb), TV and online content (10 Feb and 15 Sep), and European co-development (2 Mar). Albania joined MEDIA fully in September 2025.",
    "note": "Not open to Kosovo, which takes part only in the Culture strand.",
    "link": "https://euagenda.eu/funding-calls/culture",
-   "src": "check"
+   "src": "official"
   },
   {
    "id": "jm",
@@ -220,6 +455,35 @@
    "src": "official"
   },
   {
+   "id": "ka15x",
+   "short": "Youth exchanges",
+   "name": "Erasmus+ Youth Exchanges and Youth Worker Mobility (KA152, KA153)",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-11",
+    "2027-10-05"
+   ],
+   "time": "12:00 Brussels time",
+   "who": {
+    "ngo": "Partner or host (youth organisations)",
+    "pub": "Partner or host (public youth bodies)"
+   },
+   "topics": [
+    "youth"
+   ],
+   "funds": "International youth exchanges, and training and networking for youth workers. The partner from the EU or an associated country applies to its national agency.",
+   "partners": "At least one organisation from an EU Member State or associated country, which applies",
+   "needsAbroad": true,
+   "note": "February is for projects starting between June and December 2027.",
+   "link": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/youth-exchanges",
+   "src": "official"
+  },
+  {
    "id": "em",
    "short": "Erasmus Mundus",
    "name": "Erasmus Mundus: joint master's and design measures",
@@ -241,6 +505,32 @@
    "funds": "Joint master's programmes run by universities from several countries.",
    "needsAbroad": true,
    "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202606148",
+   "src": "official"
+  },
+  {
+   "id": "ka171",
+   "short": "Credit mobility",
+   "name": "Erasmus+ International Credit Mobility (KA171)",
+   "prog": "Erasmus+",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-18"
+   ],
+   "time": "12:00 CET",
+   "who": {
+    "hei": "Partner (an EU university applies)"
+   },
+   "topics": [
+    "edu"
+   ],
+   "funds": "Student and staff exchanges in both directions between EU and Western Balkan universities.",
+   "partners": "An agreement with a university in the EU or an associated country that holds the Erasmus Charter; that university applies to its national agency",
+   "needsAbroad": true,
+   "link": "https://www.oph.fi/en/programmes/erasmus-global-mobility-higher-education-ka171-application-guidelines-2027",
    "src": "official"
   },
   {
@@ -451,8 +741,8 @@
    "dates": [
     "2027-09-14"
    ],
-   "notOpen": true,
-   "opensText": "Spring 2027 (to be confirmed)",
+   "opens": "2027-04-06",
+   "time": "17:00 Brussels time",
    "who": {
     "hei": "Lead (host institution)"
    },
@@ -460,8 +750,9 @@
     "res"
    ],
    "funds": "Recruiting a leading researcher and team to lift research excellence.",
-   "link": "https://www.gov.pl/attachment/5bd3c799-3f1f-4e1c-a4ee-df013537203b",
-   "src": "check"
+   "amount": "€1.5M to €2.5M per project",
+   "link": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2026-2027/wp-11-widening-participation-and-strengthening-the-european-research-area_horizon-2026-2027_en.pdf",
+   "src": "official"
   },
   {
    "id": "eicpre",
@@ -477,6 +768,7 @@
     "2027-11-18"
    ],
    "opens": "2027-05-05",
+   "time": "17:00 Brussels time",
    "who": {
     "sme": "Applies alone (deep-tech start-ups)"
    },
@@ -485,9 +777,9 @@
     "res"
    ],
    "funds": "Helps early deep-tech companies in Widening countries become investor-ready.",
-   "amount": "Up to €1M per company",
-   "link": "https://www.era.gv.at/news-items/eic-pre-accelerator-supports-70-early-stage-deep-tech-companies-from-widening-countries/",
-   "src": "check"
+   "amount": "€500,000 to €1M per company (70% of costs)",
+   "link": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pre-accelerator_en",
+   "src": "official"
   },
   {
    "id": "culture",
@@ -500,7 +792,7 @@
     "XK"
    ],
    "dates": null,
-   "opensText": "Call expected early 2027",
+   "opensText": "Call expected in the first quarter of 2027",
    "who": {
     "ngo": "Lead or partner",
     "pub": "Lead or partner (cultural institutions)",
@@ -512,8 +804,8 @@
    "funds": "Cross-border cultural projects.",
    "amount": "€61M call budget",
    "needsAbroad": true,
-   "link": "https://www.lovguiden.dk/en/det-offentlige/eacea-uddannelse-audiovisuel-og-kultur/2026-09-30-creative-europe-2027-foerste-indkaldelser-aabnet-med-402-mio-euro",
-   "src": "check"
+   "link": "https://culture.ec.europa.eu/whats-new/news/creative-europe-in-2027-one-last-year-before-the-new-budget-cycle",
+   "src": "official"
   },
   {
    "id": "cost",
@@ -560,6 +852,76 @@
    "src": "official"
   },
   {
+   "id": "btd",
+   "short": "Balkan Trust for Democracy",
+   "name": "Balkan Trust for Democracy (GMF) grants",
+   "prog": "German Marshall Fund",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "ngo": "Lead (CSOs registered in the Western Balkans)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Support for civil society working on democracy and good governance in the Western Balkans.",
+   "note": "There is no fixed call: send a short idea in English by email first. No humanitarian aid, infrastructure or equipment.",
+   "link": "https://www.gmfus.org/btd-grantmaking",
+   "src": "official"
+  },
+  {
+   "id": "ggp-al",
+   "short": "Japan GGP Albania",
+   "name": "Japan's Grant Assistance for Grassroots Human Security Projects: Albania",
+   "prog": "Government of Japan",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "rolling": true,
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "pub": "Lead (municipalities, schools, hospitals)"
+   },
+   "topics": [
+    "local",
+    "edu"
+   ],
+   "funds": "Equipment and small building works that meet basic needs, for example in schools, health centres and communities.",
+   "amount": "Up to 25 million yen per project (check the current guidelines)",
+   "note": "Applications go to the Embassy of Japan by email at any time of year. Late applications move to the next year's selection.",
+   "link": "https://www.al.emb-japan.go.jp/itpr_ja/11_000001_00650.html",
+   "src": "official"
+  },
+  {
+   "id": "ggp-xk",
+   "short": "Japan GGP Kosovo",
+   "name": "Japan's Grant Assistance for Grassroots Human Security Projects: Kosovo",
+   "prog": "Government of Japan",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "pub": "Lead (municipalities, schools, hospitals)"
+   },
+   "topics": [
+    "local",
+    "edu"
+   ],
+   "funds": "Equipment and small building works that meet basic needs, for example in schools, health centres and communities.",
+   "amount": "Up to 20 million yen per project (check the current guidelines)",
+   "note": "Applications go to the Embassy of Japan by email at any time of year. Late applications move to the next year's selection.",
+   "link": "https://www.ks.emb-japan.go.jp/itpr_en/ggp.html",
+   "src": "official"
+  },
+  {
    "id": "xk-mk",
    "short": "Kosovo–N. Macedonia",
    "name": "Cross-border Programme Kosovo–North Macedonia (IPA III), 2nd call",
@@ -570,7 +932,7 @@
    ],
    "expected": "Late 2026 or early 2027",
    "expAt": "2026-12-20",
-   "last": "Call approved in June 2026; not yet published when we checked",
+   "last": "Call approved in June 2026; workshops for applicants were held in late November 2026, but the call was not yet published when we checked",
    "amount": "€2.04M call budget",
    "who": {
     "ngo": "Lead or co-applicant",
@@ -600,7 +962,7 @@
    ],
    "expected": "Date to be announced",
    "expAt": "2027-09-01",
-   "last": "The last call closed in October 2025",
+   "last": "The first call opened in September 2025; concept notes were due on 24 October 2025",
    "who": {
     "ngo": "Lead or co-applicant",
     "pub": "Lead or co-applicant"
@@ -614,7 +976,7 @@
    "area": "Programme border regions (check the programme area)",
    "areaOnly": true,
    "needsAbroad": true,
-   "link": "https://eeas.europa.eu/node/455978_sq",
+   "link": "https://albaniakosovocbc.al/",
    "src": "check"
   },
   {
@@ -626,9 +988,9 @@
    "countries": [
     "XK"
    ],
-   "expected": "Spring 2027",
-   "expAt": "2027-04-02",
-   "last": "The last call closed on 18 May 2026",
+   "expected": "Late 2026 or early 2027",
+   "expAt": "2027-01-15",
+   "last": "The last call closed on 18 May 2026. The EU Office plans a further €4.5M Civil Society Facility call (indicative: end of 2026)",
    "who": {
     "ngo": "Lead (Kosovo NGOs)"
    },
@@ -705,7 +1067,7 @@
     "cult"
    ],
    "funds": "Small, innovative civil-society and cultural projects, with attention to women and non-majority communities.",
-   "link": "https://www.eda.admin.ch/countries/kosovo/en/home/international-cooperation/projects/small-actions.html",
+   "link": "https://www.schweiz-kosovo.eda.admin.ch/en",
    "src": "official"
   },
   {
@@ -719,7 +1081,7 @@
    ],
    "expected": "2027 (watch Grants.gov)",
    "expAt": "2027-04-15",
-   "last": "The 2026 calls have closed",
+   "last": "The 2026 calls closed on 20 August 2026",
    "who": {
     "ngo": "Lead (NGOs)",
     "hei": "Lead (universities)"
@@ -796,7 +1158,7 @@
    "expected": "Spring 2027",
    "expAt": "2027-04-20",
    "last": "The last round closed on 6 May 2026",
-   "amount": "CAD 30,000 to 100,000 in the 2026 round",
+   "amount": "Usually CAD 30,000 to 60,000, up to CAD 100,000",
    "who": {
     "ngo": "Lead (local NGOs)",
     "hei": "Lead (academic institutions)",
@@ -811,77 +1173,53 @@
    "src": "official"
   },
   {
-   "id": "ggp-al",
-   "short": "Japan GGP Albania",
-   "name": "Japan's Grant Assistance for Grassroots Human Security Projects: Albania",
-   "prog": "Government of Japan",
+   "id": "fcfa",
+   "short": "Franco-German Culture Fund",
+   "name": "Franco-German Culture Fund: German and French embassies",
+   "prog": "Governments of Germany and France",
    "funder": "gov",
    "countries": [
-    "AL"
+    "AL",
+    "XK"
    ],
-   "expected": "Date set by the embassy each year",
-   "expAt": "2027-06-01",
+   "expected": "January 2027",
+   "expAt": "2027-01-20",
+   "last": "In 2026 the call in Albania opened on 20 January, with concept notes due on 4 February",
    "who": {
-    "ngo": "Lead (NGOs)",
-    "pub": "Lead (municipalities, schools, hospitals)"
+    "ngo": "Lead (cultural organisations; check the call)"
    },
    "topics": [
-    "local",
-    "edu"
+    "cult"
    ],
-   "funds": "Equipment and small building works that meet basic needs, for example in schools, health centres and communities.",
-   "note": "Applications go to the Embassy of Japan by email; see the embassy page for the current form and deadline.",
-   "link": "https://www.al.emb-japan.go.jp/itpr_ja/11_000001_00650.html",
+   "funds": "Cultural projects supported jointly by the German and French embassies.",
+   "amount": "Up to €20,000, at most 50% of costs",
+   "xk": "In Kosovo the call runs through the German Embassy in Pristina (pristina.diplo.de); 2026 concept notes were due on 27 January.",
+   "link": "https://tirana.diplo.de/al-de/willkommen-in-albanien/2752590-2752590",
    "src": "official"
   },
   {
-   "id": "ggp-xk",
-   "short": "Japan GGP Kosovo",
-   "name": "Japan's Grant Assistance for Grassroots Human Security Projects: Kosovo",
-   "prog": "Government of Japan",
+   "id": "it-balcani",
+   "short": "Italy Bando Balcani",
+   "name": "Italian Foreign Ministry \"Bando Balcani\": grants for peace, security and human rights",
+   "prog": "Government of Italy",
    "funder": "gov",
    "countries": [
+    "AL",
     "XK"
    ],
-   "expected": "Autumn 2027",
-   "expAt": "2027-10-01",
-   "last": "Recent deadlines were around October",
-   "amount": "About €70,000 to €80,000 in recent rounds (check the ceiling)",
+   "expected": "Summer 2027",
+   "expAt": "2027-08-05",
+   "last": "The 2026 call was published on 5 August 2026; applications from Kosovo were due on 30 September 2026",
    "who": {
-    "ngo": "Lead (NGOs)",
-    "pub": "Lead (municipalities, schools, hospitals)"
+    "ngo": "Lead (non-profit private organisations; check the call)"
    },
    "topics": [
-    "local",
-    "edu"
+    "dem"
    ],
-   "funds": "Equipment and small building works that meet basic needs, for example in schools, health centres and communities.",
-   "link": "https://www.ks.emb-japan.go.jp/itpr_en/ggp.html",
-   "src": "official"
-  },
-  {
-   "id": "gpek",
-   "short": "GPEK green fund",
-   "name": "GPEK Challenge Fund: green investments by Kosovo SMEs",
-   "prog": "Swiss and Swedish cooperation",
-   "funder": "gov",
-   "countries": [
-    "XK"
-   ],
-   "expected": "Rounds run until 2031",
-   "expAt": "2027-03-01",
-   "last": "The first round opened on 20 July 2026",
-   "amount": "€50,000 to €100,000, up to 70% of costs",
-   "who": {
-    "sme": "Lead (SMEs active for at least 2 years)"
-   },
-   "topics": [
-    "biz",
-    "local"
-   ],
-   "funds": "Co-investment grants for SMEs making green investments, with at least 30% co-financing in cash.",
-   "link": "https://www.helvetas.org/en/eastern-europe/kosovo/what-we-do/our-current-projects/kosovo-gpek",
-   "src": "official"
+   "funds": "Projects on peace, international security and the protection of human rights in the Balkans.",
+   "note": "Posted by the Italian embassies in Pristina and Tirana.",
+   "link": "https://ambpristina.esteri.it/en/news/dall_ambasciata/2026/08/bando-balcani-2026-call-for-grants-to-private-entities-for-peace-international-security-and-human-rights-protection/",
+   "src": "check"
   },
   {
    "id": "ryco",
@@ -921,7 +1259,7 @@
    ],
    "expected": "Spring 2027",
    "expAt": "2027-04-15",
-   "last": "The 8th call opened in April 2026",
+   "last": "The 8th call closed on 20 April 2026",
    "who": {
     "ngo": "Lead or partner (CSOs)"
    },
@@ -932,6 +1270,7 @@
     "youth"
    ],
    "funds": "Regional projects in culture, education, sustainable development and cross-border cooperation.",
+   "amount": "Up to €15,000 in the 8th call",
    "partners": "Partners from other Western Balkan economies",
    "needsAbroad": true,
    "link": "https://westernbalkansfund.org/",
@@ -1108,7 +1447,7 @@
    ],
    "expected": "Spring 2027",
    "expAt": "2027-05-01",
-   "last": "The 2026 call was published in May 2026",
+   "last": "The 2026 call ran from 14 May to 4 June 2026",
    "who": {
     "hei": "Lead (researchers at Kosovo institutions)"
    },
@@ -1116,8 +1455,34 @@
     "res"
    ],
    "funds": "Small national grants for research projects. The ministry also runs calls for publications, short mobility and doctoral support.",
+   "amount": "Up to €10,000 per project in 2026",
    "link": "https://mash.rks-gov.net/",
-   "src": "check"
+   "src": "official"
+  },
+  {
+   "id": "ama-al",
+   "short": "AMA media projects",
+   "name": "Audiovisual Media Authority (AMA): project calls on media literacy",
+   "prog": "AMA, Albania",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "expected": "January 2027",
+   "expAt": "2027-01-20",
+   "last": "Call I for 2026 ran from 14 January to 24 February 2026",
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "pub": "Lead (institutions)"
+   },
+   "topics": [
+    "dem",
+    "edu"
+   ],
+   "funds": "Projects on media and information literacy.",
+   "amount": "Up to 1,000,000 lekë per topic, with at least 25% own funding",
+   "link": "https://ama.gov.al/wp-content/uploads/Thirrje-per-aplikim-projektesh-I-per-vitin-2026.pdf",
+   "src": "official"
   }
  ]
 }
