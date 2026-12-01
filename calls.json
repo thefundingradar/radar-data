@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -427,6 +427,30 @@
    ],
    "funds": "Teaching and research on EU studies.",
    "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202606148",
+   "src": "official"
+  },
+  {
+   "id": "akkshi-piksh",
+   "short": "AKKSHI research infrastructure",
+   "name": "AKKSHI Research Infrastructure Programme (PIKSH 2027)",
+   "prog": "AKKSHI, Albania",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-02-05"
+   ],
+   "time": "10:00",
+   "who": {
+    "hei": "Lead (public higher education institutions)"
+   },
+   "topics": [
+    "res"
+   ],
+   "funds": "Projects that create, modernise, expand or integrate scientific research infrastructure.",
+   "note": "Applications opened on 20 November 2026.",
+   "link": "https://nasri.gov.al/thirrjet/thirrje-per-financimin-e-programit-te-infrastruktures-se-kerkimit-shkencor-piksh-2027/",
    "src": "official"
   },
   {
@@ -874,6 +898,58 @@
    "src": "official"
   },
   {
+   "id": "eed",
+   "short": "European Endowment for Democracy",
+   "name": "European Endowment for Democracy (EED) grants",
+   "prog": "European Endowment for Democracy",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "ngo": "Lead (CSOs, movements and independent media; registration is not required)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Support for civil society, independent media and activists working for democracy.",
+   "amount": "Most grants are €10,000 to €50,000",
+   "note": "There are no fixed calls: requests can be sent at any time and are reviewed in about 8 to 12 weeks. Informal groups and individual activists can also apply.",
+   "link": "https://democracyendowment.eu/support",
+   "src": "official"
+  },
+  {
+   "id": "wbf-mg",
+   "short": "WBF Matching Grants",
+   "name": "Western Balkans Fund: Matching Grants for regional projects and events",
+   "prog": "Western Balkans Fund",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "ngo": "Lead (CSOs, business or media associations, cultural and sports institutions)",
+    "pub": "Lead (public bodies)",
+    "hei": "Lead (educational institutions)"
+   },
+   "topics": [
+    "cult",
+    "edu",
+    "local"
+   ],
+   "funds": "Co-funding for short regional projects and events on cultural cooperation, education and science, and sustainable development.",
+   "amount": "Up to €10,000, at most 50% of eligible costs",
+   "partners": "At least two partners from two different Western Balkan economies",
+   "needsAbroad": true,
+   "note": "No fixed deadline: applications go to WBF by email and are assessed in seasonal rounds, so ask WBF when the next round closes. The other 50% must already be secured from other donors. Projects last 2 to 4 months and take place in the Western Balkans.",
+   "link": "https://westernbalkansfund.org/wbf-matching-grants/",
+   "src": "check"
+  },
+  {
    "id": "ggp-al",
    "short": "Japan GGP Albania",
    "name": "Japan's Grant Assistance for Grassroots Human Security Projects: Albania",
@@ -1033,9 +1109,9 @@
    "countries": [
     "AL"
    ],
-   "expected": "January 2027",
+   "expected": "Not announced",
    "expAt": "2027-01-15",
-   "last": "Concept notes were due on 10 February 2025 in the last call we found",
+   "last": "The last public call we found was in January 2025, with concept notes due on 10 February 2025; none was posted in 2026",
    "who": {
     "ngo": "Lead (NGOs)"
    },
@@ -1209,7 +1285,7 @@
    ],
    "expected": "Summer 2027",
    "expAt": "2027-08-05",
-   "last": "The 2026 call was published on 5 August 2026; applications from Kosovo were due on 30 September 2026",
+   "last": "The 2026 call was published on 5 August 2026; applications were due on 30 September 2026 (12:00 Rome time)",
    "who": {
     "ngo": "Lead (non-profit private organisations; check the call)"
    },
@@ -1217,9 +1293,10 @@
     "dem"
    ],
    "funds": "Projects on peace, international security and the protection of human rights in the Balkans.",
+   "amount": "€400,000 call budget in 2026; up to €50,000 per project, at most 90% of costs",
    "note": "Posted by the Italian embassies in Pristina and Tirana.",
    "link": "https://ambpristina.esteri.it/en/news/dall_ambasciata/2026/08/bando-balcani-2026-call-for-grants-to-private-entities-for-peace-international-security-and-human-rights-protection/",
-   "src": "check"
+   "src": "official"
   },
   {
    "id": "ryco",
@@ -1326,7 +1403,7 @@
   {
    "id": "akkshi",
    "short": "AKKSHI",
-   "name": "AKKSHI national research programmes (PKKZH, PTI, PIKSH)",
+   "name": "AKKSHI national research programmes (PKKZH, PTI)",
    "prog": "AKKSHI, Albania",
    "funder": "nat",
    "countries": [
@@ -1341,9 +1418,10 @@
    "topics": [
     "res"
    ],
-   "funds": "National funding for research and development projects (PKKZH), technology and innovation projects (PTI) and research infrastructure (PIKSH).",
+   "funds": "National funding for research and development projects (PKKZH) and technology and innovation projects (PTI).",
    "link": "https://nasri.gov.al/njoftime/",
-   "src": "official"
+   "src": "official",
+   "note": "The research infrastructure call (PIKSH 2027) is already open and listed separately."
   },
   {
    "id": "i4a",
