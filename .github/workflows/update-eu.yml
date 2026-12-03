@@ -2,7 +2,7 @@ name: Update EU calls
 
 on:
   schedule:
-    - cron: "23 4 */2 * *"   # every 2 days at 04:23 UTC
+    - cron: "23 4 * * *"   # every 2 days at 04:23 UTC
   workflow_dispatch:          # lets you run it by hand from the Actions tab
 
 permissions:
