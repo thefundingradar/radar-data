@@ -1,61 +1,7 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
-  {
-   "id": "bg-al",
-   "short": "Bulgarian aid Albania",
-   "name": "Bulgarian development aid: projects in Albania starting in 2027",
-   "prog": "Government of Bulgaria",
-   "funder": "gov",
-   "countries": [
-    "AL"
-   ],
-   "dates": [
-    "2026-12-01"
-   ],
-   "time": "17:00 Tirana time",
-   "who": {
-    "pub": "Lead (public bodies, municipalities, schools, health and social institutions)",
-    "ngo": "Lead (local and international NGOs)"
-   },
-   "topics": [
-    "local",
-    "edu",
-    "biz"
-   ],
-   "funds": "Projects on administrative capacity for EU accession, education, vocational skills and social services, and local economic development.",
-   "amount": "€10,000 minimum; up to €75,000 for goods or services, €150,000 for works",
-   "note": "Applications go to the Bulgarian Embassy in Tirana by email. Joint work with Bulgarian institutions gets priority.",
-   "link": "https://mfa.bg/en/embassies/albania/news/49490",
-   "src": "official"
-  },
-  {
-   "id": "bg-xk",
-   "short": "Bulgarian aid Kosovo",
-   "name": "Bulgarian development aid: call for proposals 2027 in Kosovo",
-   "prog": "Government of Bulgaria",
-   "funder": "gov",
-   "countries": [
-    "XK"
-   ],
-   "dates": [
-    "2026-12-01"
-   ],
-   "who": {
-    "pub": "Lead (public bodies, municipalities, schools, health and social institutions)",
-    "ngo": "Lead (local and international NGOs)"
-   },
-   "topics": [
-    "biz",
-    "edu"
-   ],
-   "funds": "Projects on economic growth and entrepreneurship, and on better education, for example equipping classrooms and renovating schools.",
-   "amount": "€10,000 minimum; up to €75,000 for goods or services, €150,000 for works",
-   "note": "Applications go to the Bulgarian Embassy in Pristina by email, as a Word file plus a signed PDF.",
-   "link": "https://www.mfa.bg/en/embassies/kosovo/news/49533",
-   "src": "official"
-  },
   {
    "id": "idea-al",
    "short": "STEP-EU grants",
@@ -108,6 +54,33 @@
    "src": "official"
   },
   {
+   "id": "tirana-green",
+   "short": "Tirana green grants",
+   "name": "Tirana Municipality: grants for green businesses (recycling, clean energy, less pollution, environmental education)",
+   "prog": "Tirana Municipality",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2026-12-16"
+   ],
+   "amount": "Up to 500,000 lekë for a new business idea; up to 1,500,000 lekë for an existing business. The municipality pays 80%; 25 million lekë in total",
+   "who": {
+    "sme": "Lead (small businesses with gross revenue up to 14 million lekë a year; sole traders need 18 months of activity. People with an idea for a green business can also apply)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "Six-month projects on the circular economy and recycling, clean energy and energy efficiency, cutting pollution, and environmental education.",
+   "area": "Tirana municipality",
+   "areaOnly": true,
+   "note": "Applications go by email and as a paper file at the same time. Applicants must have no unpaid local taxes in Tirana. No closing time is given, so apply early.",
+   "link": "https://tirana.al/artikull/thirrje-per-aplikime-ne-programin-e-mbeshtetje-financiare-per-grante-per-zhvillim-te-qendrueshem-ne-fushat-e-riciklimitenergjise-se-paster-reduktimit-te-ndotjes-dhe-edukimit-mjedisor",
+   "src": "official"
+  },
+  {
    "id": "sa-mmm",
    "short": "South Adriatic",
    "name": "Interreg IPA South Adriatic: small-scale capitalisation projects (MMM)",
@@ -138,6 +111,63 @@
    "src": "check"
   },
   {
+   "id": "ascend-al",
+   "short": "ASCEND tourism grants",
+   "name": "ASCEND: grants for adventure-tourism SMEs in Albanian protected areas",
+   "prog": "EU-funded project (Interreg IPA South Adriatic)",
+   "funder": "eu",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2026-12-28"
+   ],
+   "time": "16:30 Tirana time",
+   "amount": "Up to €10,000 per company (up to 100% of costs, reimbursed after spending); €80,000 in total",
+   "who": {
+    "sme": "Lead (micro, small and medium enterprises registered with QKB in adventure tourism)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "New or better adventure-tourism products, services and routes in national parks and protected areas, with particular attention to the new Vjosa River national park.",
+   "area": "National parks and protected areas of Albania",
+   "areaOnly": true,
+   "note": "Run by the Ministry of Environment. One application per company, by email. One rule says the company must be \"established in 2025/2026\" in the park areas; ask the ministry whether older firms can apply. Questions by 7 December.",
+   "link": "https://mjedisi.gov.al/en/newsroom/ministria-e-mjedisit-hap-thirrjen-publike-per-grante-per-nvm-te-ne-kuader-te-projektit-ascend/",
+   "src": "official"
+  },
+  {
+   "id": "eitum-fss",
+   "short": "EIT Urban Mobility start-up funding",
+   "name": "EIT Urban Mobility: financial support to start-ups in a funding round",
+   "prog": "EIT Urban Mobility",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-11",
+    "2027-04-12",
+    "2027-08-30",
+    "2027-11-15"
+   ],
+   "time": "17:00 CET",
+   "amount": "Up to €2.5M per company",
+   "who": {
+    "sme": "Applies alone (start-ups in an ongoing pre-seed, seed or Series A round)"
+   },
+   "topics": [
+    "biz"
+   ],
+   "funds": "EIT Urban Mobility joins funding rounds alongside venture capital or other private investors. Start-ups need a prototype, pilot or MVP.",
+   "note": "The pre-money valuation must be €50M or less and founders or the executive team must jointly hold over 40% of shares. EIT Urban Mobility does not lead rounds. Check the call manual for the form of support. A start-up can apply to at most two cut-offs in a row.",
+   "link": "https://www.eiturbanmobility.eu/call-for-proposals/financial-support-to-startups-open-call-3/",
+   "src": "official"
+  },
+  {
    "id": "nm-al",
    "short": "N. Macedonia–Albania",
    "name": "Cross-border Programme North Macedonia–Albania (IPA III), 2nd call",
@@ -164,6 +194,33 @@
    "areaOnly": true,
    "needsAbroad": true,
    "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187670PROSPECTSEN",
+   "src": "official"
+  },
+  {
+   "id": "catalyse-neb",
+   "short": "Catalyse NEB",
+   "name": "Catalyse NEB 2027: New European Bauhaus programme for start-ups",
+   "prog": "EIT Community New European Bauhaus",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-15"
+   ],
+   "time": "17:00 CET",
+   "amount": "€22,000 grant per start-up, for travel, events and outreach",
+   "who": {
+    "sme": "Applies alone (for-profit start-ups incorporated after 1 January 2022)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "A support programme for New European Bauhaus start-ups: mentoring plus a grant for travel, events and outreach.",
+   "note": "Start-ups must have raised no more than €1M, founders must own over 50% of shares, and they must agree to sign a SAFE (simple agreement for future equity) with an EIT KIC. The call page says 17:00 CEST and the guide 17:00 CET; plan for CET.",
+   "link": "https://neb.eitcommunity.eu/catalyse-neb-2027/",
    "src": "official"
   },
   {
@@ -344,40 +401,6 @@
    "src": "official"
   },
   {
-   "id": "v4plus",
-   "short": "Visegrad+",
-   "name": "Visegrad+ Grants",
-   "prog": "International Visegrad Fund",
-   "funder": "fdn",
-   "countries": [
-    "AL",
-    "XK"
-   ],
-   "dates": [
-    "2027-02-01"
-   ],
-   "opens": "2027-01-01",
-   "time": "12:00 (noon)",
-   "who": {
-    "ngo": "Lead or partner (check the rules)",
-    "hei": "Lead or partner (check the rules)",
-    "pub": "Lead or partner (check the rules)"
-   },
-   "topics": [
-    "edu",
-    "cult",
-    "dem",
-    "local"
-   ],
-   "funds": "Projects that bring together partners from the Visegrad countries (Czechia, Hungary, Poland, Slovakia) and the Western Balkans.",
-   "amount": "Up to 100% of costs; projects last up to 18 months",
-   "partners": "Usually three partners from Visegrad countries plus one from the Western Balkans",
-   "needsAbroad": true,
-   "note": "Registration opens at noon on 1 January. If the lead is from the Western Balkans, two Visegrad partners are enough when a second Western Balkan or Eastern Partnership partner joins.",
-   "link": "https://visegradfund.org/visegrad-plus-grants-apply",
-   "src": "official"
-  },
-  {
    "id": "media",
    "short": "MEDIA",
    "name": "Creative Europe MEDIA: games, TV and co-development",
@@ -403,6 +426,33 @@
    "funds": "Video games and immersive content (2 Feb), TV and online content (10 Feb and 15 Sep), and European co-development (2 Mar). Albania joined MEDIA fully in September 2025.",
    "note": "Not open to Kosovo, which takes part only in the Culture strand.",
    "link": "https://euagenda.eu/funding-calls/culture",
+   "src": "official"
+  },
+  {
+   "id": "ij4eu",
+   "short": "IJ4EU",
+   "name": "IJ4EU: grants for cross-border investigative journalism",
+   "prog": "IJ4EU (funded by Creative Europe)",
+   "funder": "eu",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-02-02"
+   ],
+   "amount": "Up to €50,000 (Investigation Support Scheme) or €20,000 (Freelancer Support Scheme)",
+   "who": {
+    "ngo": "Lead or team member (non-profit newsrooms and journalist teams)",
+    "sme": "Lead or team member (media outlets)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Cross-border investigations by teams of journalists and newsrooms. A separate scheme supports teams of freelancers.",
+   "partners": "Team members based in at least two eligible countries",
+   "needsAbroad": true,
+   "note": "Kosovo is not an eligible country: journalists there can only join a team that already has members in two eligible countries. The page gives no closing time.",
+   "link": "https://investigativejournalismforeu.net/grants/investigation-support-scheme/",
    "src": "official"
   },
   {
@@ -921,6 +971,31 @@
    "src": "official"
   },
   {
+   "id": "allianz-fdn",
+   "short": "Allianz Foundation",
+   "name": "Allianz Foundation: Idea Portal for non-profit projects",
+   "prog": "Allianz Foundation",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "rolling": true,
+   "amount": "Generally up to €300,000, at most 75% of total costs",
+   "who": {
+    "ngo": "Lead (non-profit organisations only)"
+   },
+   "topics": [
+    "local",
+    "dem",
+    "cult"
+   ],
+   "funds": "Projects on sustainable cities, trustworthy information and socially engaged arts, carried out mainly in Council of Europe countries or Kosovo.",
+   "note": "There are no fixed calls: ideas can be sent through the online Idea Portal at any time. At least 25% must come from own funds or other donors.",
+   "link": "https://allianzfoundation.org/idea-portal/",
+   "src": "official"
+  },
+  {
    "id": "wbf-mg",
    "short": "WBF Matching Grants",
    "name": "Western Balkans Fund: Matching Grants for regional projects and events",
@@ -1299,6 +1374,59 @@
    "src": "official"
   },
   {
+   "id": "bg-al",
+   "short": "Bulgarian aid Albania",
+   "name": "Bulgarian development aid: call for proposals in Albania",
+   "prog": "Government of Bulgaria",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "expected": "Autumn 2027",
+   "expAt": "2027-10-25",
+   "last": "The call for projects starting in 2027 was published on 23 October 2026 and closed on 1 December 2026",
+   "amount": "In the 2027 call: €10,000 minimum; up to €75,000 for goods or services, €150,000 for works",
+   "who": {
+    "pub": "Lead (public bodies, municipalities, schools, health and social institutions)",
+    "ngo": "Lead (local and international NGOs)"
+   },
+   "topics": [
+    "local",
+    "edu",
+    "biz"
+   ],
+   "funds": "Projects on administrative capacity for EU accession, education, vocational skills and social services, and local economic development.",
+   "note": "Applications go to the Bulgarian Embassy in Tirana by email. Joint work with Bulgarian institutions gets priority.",
+   "link": "https://mfa.bg/en/embassies/albania/news/49490",
+   "src": "official"
+  },
+  {
+   "id": "bg-xk",
+   "short": "Bulgarian aid Kosovo",
+   "name": "Bulgarian development aid: call for proposals in Kosovo",
+   "prog": "Government of Bulgaria",
+   "funder": "gov",
+   "countries": [
+    "XK"
+   ],
+   "expected": "Autumn 2027",
+   "expAt": "2027-10-25",
+   "last": "The call for projects starting in 2027 was published on 27 October 2026 and closed on 1 December 2026",
+   "amount": "In the 2027 call: €10,000 minimum; up to €75,000 for goods or services, €150,000 for works",
+   "who": {
+    "pub": "Lead (public bodies, municipalities, schools, health and social institutions)",
+    "ngo": "Lead (local and international NGOs)"
+   },
+   "topics": [
+    "biz",
+    "edu"
+   ],
+   "funds": "Projects on economic growth and entrepreneurship, and on better education, for example equipping classrooms and renovating schools.",
+   "note": "Applications go to the Bulgarian Embassy in Pristina by email, as a Word file plus a signed PDF.",
+   "link": "https://www.mfa.bg/en/embassies/kosovo/news/49533",
+   "src": "official"
+  },
+  {
    "id": "ryco",
    "short": "RYCO",
    "name": "RYCO: regional youth exchange projects",
@@ -1323,6 +1451,38 @@
    "needsAbroad": true,
    "link": "https://www.rycowb.org/",
    "src": "official"
+  },
+  {
+   "id": "v4plus",
+   "short": "Visegrad+",
+   "name": "Visegrad+ Grants",
+   "prog": "International Visegrad Fund",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "expected": "1 February 2027 (not yet confirmed)",
+   "expAt": "2027-02-01",
+   "last": "The last round opened on 1 September 2026 and closed on 1 October 2026 (12:00); results are due on 22 December 2026",
+   "amount": "Up to 100% of costs; projects last up to 18 months",
+   "who": {
+    "ngo": "Lead or partner (check the rules)",
+    "hei": "Lead or partner (check the rules)",
+    "pub": "Lead or partner (check the rules)"
+   },
+   "topics": [
+    "edu",
+    "cult",
+    "dem",
+    "local"
+   ],
+   "funds": "Projects that bring together partners from the Visegrad countries (Czechia, Hungary, Poland, Slovakia) and the Western Balkans.",
+   "partners": "Usually three partners from Visegrad countries plus one from the Western Balkans",
+   "needsAbroad": true,
+   "note": "The fund's rules give regular deadlines at noon on 1 February, 1 June and 1 October, but the page shows no 2027 round yet. If the lead is from the Western Balkans, two Visegrad partners are enough when a second Western Balkan or Eastern Partnership partner joins.",
+   "link": "https://visegradfund.org/visegrad-plus-grants-apply",
+   "src": "check"
   },
   {
    "id": "wbf",
