@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -224,6 +224,35 @@
    "src": "official"
   },
   {
+   "id": "cme-res",
+   "short": "Culture Moves Europe hosts",
+   "name": "Culture Moves Europe: call for residency hosts 2026–2027",
+   "prog": "Creative Europe (run by the Goethe-Institut)",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-18"
+   ],
+   "opens": "2026-10-15",
+   "time": "23:59 CET",
+   "who": {
+    "ngo": "Applies alone (non-profits, NGOs and foundations in the cultural sectors)",
+    "pub": "Applies alone (public bodies, such as cultural institutions)",
+    "sme": "Applies alone (companies and self-employed people in the cultural sectors)"
+   },
+   "topics": [
+    "cult"
+   ],
+   "funds": "Hosting 1 to 5 artists or cultural professionals from other Creative Europe countries for a residency of 21 to 90 days, between April 2027 and March 2028.",
+   "amount": "€50 a day per resident for the host, plus €30 a day and €400 or €800 travel for each resident; up to €55,000 per residency (€60,000 with accessibility support)",
+   "note": "For organisations in architecture, cultural heritage, design and fashion, literature, music, performing arts or visual arts. The residency takes place in the host's own country; no partners are needed. One application per host, through the Goethe-Institut portal.",
+   "link": "https://www.goethe.de/en/kul/foe/cmr.html",
+   "src": "official"
+  },
+  {
    "id": "eic-acc",
    "short": "EIC Accelerator",
    "name": "EIC Accelerator",
@@ -398,6 +427,40 @@
    "amount": "€50,000 to €100,000, up to 70% of costs",
    "note": "Expressions of interest are reviewed as they arrive, so apply early. More calls are planned from 2027 onwards.",
    "link": "https://www.helvetas.org/Publications-PDFs/Eastern-Europe-Caucasus/Kosovo/GPEK/Challenge-fund/English/Call%20for%20Proposals_GPEK.pdf",
+   "src": "official"
+  },
+  {
+   "id": "v4plus",
+   "short": "Visegrad+",
+   "name": "Visegrad+ Grants",
+   "prog": "International Visegrad Fund",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-01"
+   ],
+   "opens": "2027-01-01",
+   "time": "12:00 (noon)",
+   "amount": "Up to 100% of costs; projects last up to 18 months",
+   "who": {
+    "ngo": "Lead or partner (check the rules)",
+    "hei": "Lead or partner (check the rules)",
+    "pub": "Lead or partner (check the rules)"
+   },
+   "topics": [
+    "edu",
+    "cult",
+    "dem",
+    "local"
+   ],
+   "funds": "Projects that bring together partners from the Visegrad countries (Czechia, Hungary, Poland, Slovakia) and the Western Balkans.",
+   "partners": "Usually three partners from Visegrad countries plus one from the Western Balkans",
+   "needsAbroad": true,
+   "note": "Results are due on 30 April 2027. The fund's regular deadlines are 1 February, 1 June and 1 October. If the lead is from the Western Balkans, two Visegrad partners are enough when a second Western Balkan or Eastern Partnership partner joins. Overheads can be at most 15% of the grant. Consultations with the fund are possible up to 14 days before the deadline.",
+   "link": "https://visegradfund.org/visegrad-plus-grants-apply",
    "src": "official"
   },
   {
@@ -1073,6 +1136,51 @@
    "src": "official"
   },
   {
+   "id": "kcsf-urgent",
+   "short": "KCSF urgent grants",
+   "name": "Kosovar Civil Society Foundation: urgent grants and support for international networking",
+   "prog": "KCSF (EJA Kosovo, co-funded by Switzerland and Sweden)",
+   "funder": "fdn",
+   "countries": [
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "ngo": "Lead (non-profit organisations, informal initiatives and activists in Kosovo; not branches of foreign NGOs)"
+   },
+   "topics": [
+    "dem",
+    "local"
+   ],
+   "funds": "Quick, small grants for civil society to act on urgent issues, plus help for Kosovo NGOs to join international networks and events.",
+   "amount": "Urgent grants up to €3,000 (an older FAQ says up to €5,000); up to €1,000 for networking or for representation at events abroad",
+   "note": "No deadline. Apply online in Albanian, Serbian or English. Check the current amount on the call page.",
+   "link": "https://kcsfoundation.org/en/grants/",
+   "src": "check"
+  },
+  {
+   "id": "civic-emergency",
+   "short": "Civic Emergency Fund",
+   "name": "Civic Emergency Fund: urgent support for civil society under threat",
+   "prog": "Trag Foundation and Kosovar Civil Society Foundation",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "rolling": true,
+   "who": {
+    "ngo": "Lead (organisations, informal groups and activists)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Fast, flexible help when legal, security, digital or psychosocial threats put an organisation's work or its activists at risk.",
+   "note": "Not project funding: it helps groups keep working during a crisis. Amounts and closing date are not stated; apply through civicemergencyfund.com. Also covers Bosnia and Herzegovina, Croatia, Montenegro, North Macedonia and Serbia.",
+   "link": "https://tragfondacija.org/en/?p=16555",
+   "src": "check"
+  },
+  {
    "id": "xk-mk",
    "short": "Kosovo–N. Macedonia",
    "name": "Cross-border Programme Kosovo–North Macedonia (IPA III), 2nd call",
@@ -1451,38 +1559,6 @@
    "needsAbroad": true,
    "link": "https://www.rycowb.org/",
    "src": "official"
-  },
-  {
-   "id": "v4plus",
-   "short": "Visegrad+",
-   "name": "Visegrad+ Grants",
-   "prog": "International Visegrad Fund",
-   "funder": "fdn",
-   "countries": [
-    "AL",
-    "XK"
-   ],
-   "expected": "1 February 2027 (not yet confirmed)",
-   "expAt": "2027-02-01",
-   "last": "The last round opened on 1 September 2026 and closed on 1 October 2026 (12:00); results are due on 22 December 2026",
-   "amount": "Up to 100% of costs; projects last up to 18 months",
-   "who": {
-    "ngo": "Lead or partner (check the rules)",
-    "hei": "Lead or partner (check the rules)",
-    "pub": "Lead or partner (check the rules)"
-   },
-   "topics": [
-    "edu",
-    "cult",
-    "dem",
-    "local"
-   ],
-   "funds": "Projects that bring together partners from the Visegrad countries (Czechia, Hungary, Poland, Slovakia) and the Western Balkans.",
-   "partners": "Usually three partners from Visegrad countries plus one from the Western Balkans",
-   "needsAbroad": true,
-   "note": "The fund's rules give regular deadlines at noon on 1 February, 1 June and 1 October, but the page shows no 2027 round yet. If the lead is from the Western Balkans, two Visegrad partners are enough when a second Western Balkan or Eastern Partnership partner joins.",
-   "link": "https://visegradfund.org/visegrad-plus-grants-apply",
-   "src": "check"
   },
   {
    "id": "wbf",
