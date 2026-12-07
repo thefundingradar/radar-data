@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -165,6 +165,36 @@
    "funds": "EIT Urban Mobility joins funding rounds alongside venture capital or other private investors. Start-ups need a prototype, pilot or MVP.",
    "note": "The pre-money valuation must be €50M or less and founders or the executive team must jointly hold over 40% of shares. EIT Urban Mobility does not lead rounds. Check the call manual for the form of support. A start-up can apply to at most two cut-offs in a row.",
    "link": "https://www.eiturbanmobility.eu/call-for-proposals/financial-support-to-startups-open-call-3/",
+   "src": "official"
+  },
+  {
+   "id": "eurimages",
+   "short": "Eurimages co-production",
+   "name": "Eurimages: co-production support for feature films",
+   "prog": "Council of Europe (Eurimages fund)",
+   "funder": "fdn",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-01-13",
+    "2027-04-02",
+    "2027-09-10"
+   ],
+   "time": "12:00 noon CET",
+   "amount": "Up to €500,000, at most 17% of the production cost for fiction and animation (25% with a woman director) and 25% for documentaries. Up to €150,000 is a grant; above that it is an interest-free advance repaid from the film's revenues",
+   "who": {
+    "sme": "Lead or co-producer (independent production companies, majority-owned by nationals of Eurimages member states)"
+   },
+   "topics": [
+    "cult",
+    "biz"
+   ],
+   "funds": "Feature-length fiction, animation and documentary films (at least 70 minutes) made for cinema release.",
+   "partners": "At least one co-producer from another Eurimages member state; in a two-country project the smaller partner holds at least 20%, in larger ones each partner at least 10%",
+   "needsAbroad": true,
+   "note": "At least 50% of the financing in each co-producing country must be confirmed when applying. Producers should contact the national Eurimages representative, at the National Center of Cinematography in Tirana, before applying. Kosovo is not a Eurimages member.",
+   "link": "https://www.coe.int/web/eurimages/deadlines",
    "src": "official"
   },
   {
