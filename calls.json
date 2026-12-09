@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -90,7 +90,7 @@
     "AL"
    ],
    "dates": [
-    "2026-12-21"
+    "2026-12-19"
    ],
    "time": "11:59 AM",
    "who": {
@@ -106,7 +106,7 @@
    "partners": "Up to 4 partners from at least two of Italy, Albania and Montenegro; at least one must be from Italy",
    "area": "All of Albania and Montenegro, plus Puglia and Molise in Italy",
    "needsAbroad": true,
-   "note": "The call closes 90 days after it was published (21 September 2026). By that count the last day may be 19 December; check the date on the programme site and apply early.",
+   "note": "The call text says it stays open for 90 calendar days from publication on 21 September 2026, until 11:59 AM of the 90th day. By that count the last day is 19 December 2026; some listings show 21 December. Check the date on the programme site and apply by 19 December to be safe.",
    "link": "https://southadriatic.eu/",
    "src": "check"
   },
@@ -1617,6 +1617,61 @@
    "partners": "Partners from other Western Balkan economies",
    "needsAbroad": true,
    "link": "https://westernbalkansfund.org/",
+   "src": "official"
+  },
+  {
+   "id": "gefund",
+   "short": "Gender Equality Fund WB",
+   "name": "Western Balkans Fund: Gender Equality Fund for the Western Balkans (GEFund)",
+   "prog": "Western Balkans Fund (EU and Swiss funding)",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "expected": "2027 (not announced yet)",
+   "expAt": "2027-05-15",
+   "last": "The first call closed on 10 June 2026; six projects were selected in August 2026",
+   "who": {
+    "ngo": "Lead or partner (CSOs, and culture, sports, business and media associations)",
+    "hei": "Lead or partner (educational institutions)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Regional projects on gender equality and women's empowerment.",
+   "amount": "€30,000 to €40,000 per project in the first call, up to 90% of costs",
+   "partners": "A lead applicant plus at least two partners, from at least three Western Balkan economies",
+   "needsAbroad": true,
+   "note": "Only non-profit organisations can apply; companies and individuals cannot. Projects in the first call lasted 8 to 12 months.",
+   "link": "https://gefund.westernbalkansfund.org/",
+   "src": "official"
+  },
+  {
+   "id": "eyf",
+   "short": "European Youth Foundation",
+   "name": "Council of Europe European Youth Foundation: international youth activities and projects",
+   "prog": "Council of Europe",
+   "funder": "fdn",
+   "countries": [
+    "AL"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-03-15",
+   "last": "The calls for activities in 2027 closed on 1 April and 1 October 2026",
+   "who": {
+    "ngo": "Lead (youth NGOs registered with the European Youth Foundation)"
+   },
+   "topics": [
+    "youth",
+    "dem"
+   ],
+   "funds": "International youth meetings (camps, seminars, training courses, study visits) and longer youth projects on democracy, human rights and inclusion.",
+   "amount": "Up to €25,000 for a one-off activity and up to €60,000 for a long-term project (2027 calls)",
+   "partners": "A national youth NGO needs partner youth organisations in three other Council of Europe member states, or an international youth network as a partner",
+   "needsAbroad": true,
+   "note": "Participants must come from at least seven Council of Europe member states. Registration with the Foundation can take two weeks and must be done before the deadline. Kosovo is not a Council of Europe member state.",
+   "link": "https://www.coe.int/web/european-youth-foundation/calls",
    "src": "official"
   },
   {
