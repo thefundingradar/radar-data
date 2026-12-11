@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
-  {
-   "id": "idea-al",
-   "short": "STEP-EU grants",
-   "name": "STEP-EU: grants for CSOs on the Albanian Parliament and EU integration",
-   "prog": "EU-funded project (International IDEA)",
-   "funder": "eu",
-   "countries": [
-    "AL"
-   ],
-   "dates": [
-    "2026-12-10"
-   ],
-   "time": "23:59 CET",
-   "who": {
-    "ngo": "Lead or partner (Albanian NGOs registered for at least 3 years)"
-   },
-   "topics": [
-    "dem"
-   ],
-   "funds": "CSO and media work on the Parliament's role in EU accession: research and monitoring, citizen participation, and media reporting.",
-   "amount": "€50,000 to €75,000 for consortia; €10,000 to €20,000 for single organisations outside Tirana",
-   "partners": "Consortia need at least one more Albanian NGO, holding at least 30% of the budget",
-   "note": "Each organisation can join only one application. Applications by email.",
-   "link": "https://www.idea.int/procurement-and-tenders",
-   "src": "official"
-  },
   {
    "id": "uk-fsp-xk",
    "short": "UK peacebuilding Kosovo",
@@ -1292,6 +1266,32 @@
    "src": "official"
   },
   {
+   "id": "eit-jump",
+   "short": "EIT Jumpstarter",
+   "name": "EIT Jumpstarter: training and prizes for early-stage innovators",
+   "prog": "EIT Community",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-03-15",
+   "last": "The 2026 edition was open from 13 March to 17 May 2026",
+   "who": {
+    "sme": "Applies as a team (innovators with an idea or early-stage start-ups; at least one team member must be a citizen of an eligible country)"
+   },
+   "topics": [
+    "biz",
+    "res"
+   ],
+   "funds": "A programme for teams with an innovative idea in food and agritech, health, energy, manufacturing, raw materials or urban mobility: over 55 hours of training, mentoring and pitch coaching, with cash prizes for the best teams.",
+   "amount": "In 2026: prizes of €10,000, €5,000 or €3,000 for the top teams in each group, plus a €2,500 special prize for the best Western Balkans team",
+   "note": "Albania and Kosovo were both eligible in 2026.",
+   "link": "https://eit.europa.eu/our-activities/opportunities/eit-jumpstarter-2026",
+   "src": "official"
+  },
+  {
    "id": "matra-xk",
    "short": "MATRA Kosovo",
    "name": "MATRA Fund: Netherlands Embassy in Kosovo",
@@ -1576,7 +1576,7 @@
    ],
    "expected": "Early 2027",
    "expAt": "2027-01-20",
-   "last": "The 7th call closed on 13 February 2026",
+   "last": "The 7th call opened on 31 December 2025 and closed on 13 February 2026",
    "who": {
     "ngo": "Lead or partner (CSOs)"
    },
@@ -1675,6 +1675,67 @@
    "src": "official"
   },
   {
+   "id": "cei-cf",
+   "short": "CEI Cooperation Fund",
+   "name": "Central European Initiative (CEI) Cooperation Fund: regional events and cooperation activities",
+   "prog": "Central European Initiative",
+   "funder": "fdn",
+   "countries": [
+    "AL"
+   ],
+   "expected": "Spring 2027",
+   "expAt": "2027-04-01",
+   "last": "The 2026 call opened on 31 March 2026 and closed on 29 May 2026",
+   "who": {
+    "ngo": "Lead or partner (NGOs and CSOs)",
+    "pub": "Lead or partner (public bodies)",
+    "hei": "Lead or partner (public or private universities and institutes)"
+   },
+   "topics": [
+    "dem",
+    "local",
+    "res",
+    "cult"
+   ],
+   "funds": "Short events (meetings, workshops, conferences, trainings) and longer cooperation activities such as study visits, secondments and technical help on EU integration, in areas from good governance and media freedom to the environment, research and culture.",
+   "amount": "In 2026: up to €15,000 for an event or up to €25,000 for a longer activity, at most 50% of costs",
+   "partners": "Events need participants from at least six CEI member states; longer activities need at least two",
+   "needsAbroad": true,
+   "note": "Each institution can apply only once per call. The rest of the costs must come from own or other funds, in cash or in kind.",
+   "link": "https://www.cei.int/news/10691/cei-cooperation-fund-call-for-proposals-now-open",
+   "src": "official"
+  },
+  {
+   "id": "cei-kep",
+   "short": "CEI Know-how Exchange",
+   "name": "CEI Know-how Exchange Programme (KEP): know-how from EU to non-EU CEI countries",
+   "prog": "Central European Initiative (funded by Italy)",
+   "funder": "fdn",
+   "countries": [
+    "AL"
+   ],
+   "expected": "June 2027",
+   "expAt": "2027-06-11",
+   "last": "The 2026 call was published on 11 June 2026 and closed on 11 September 2026",
+   "who": {
+    "pub": "Lead or partner (public bodies)",
+    "ngo": "Lead or partner (NGOs working in the public interest)",
+    "hei": "Lead or partner"
+   },
+   "topics": [
+    "dem",
+    "local",
+    "res"
+   ],
+   "funds": "Capacity-building and technical-assistance projects in which an organisation from an EU country of the CEI shares know-how with a partner in Albania or another non-EU CEI country: training, workshops, study visits, secondments and technology transfer.",
+   "amount": "Up to €40,000 per project, at most 50% of costs (2026 call)",
+   "partners": "At least one know-how provider from Bulgaria, Croatia, Czechia, Hungary, Italy, Poland, Romania, Slovakia or Slovenia, plus at least one beneficiary from a non-EU CEI country",
+   "needsAbroad": true,
+   "note": "Projects last 6 to 24 months. Each organisation can submit only one proposal.",
+   "link": "https://application.cei.int/wp-content/uploads/2026/06/KEP2026_Call-for-Proposals.pdf",
+   "src": "official"
+  },
+  {
    "id": "unmik",
    "short": "UNMIK trust building",
    "name": "UNMIK Community Trust Building projects",
@@ -1753,11 +1814,13 @@
    "countries": [
     "AL"
    ],
-   "expected": "2027",
-   "expAt": "2027-03-01",
-   "last": "Grant 2026 received a record 1,219 applications",
+   "expected": "Early 2027 (not announced yet)",
+   "expAt": "2027-02-20",
+   "last": "Grant 2026 opened on 17 February 2026 and received a record 1,219 applications",
+   "amount": "In 2026: up to 1.5 million lekë (early stage), 4.5 million (validation) or 9 million (growth) per start-up, and up to 13 million lekë for support organisations; the grant covers 75% to 100% of costs",
    "who": {
-    "sme": "Lead (start-ups, incubators and accelerators)"
+    "sme": "Lead (start-ups, incubators and accelerators; individuals can apply at the early stage)",
+    "hei": "Lead (universities, as support organisations)"
    },
    "topics": [
     "biz"
