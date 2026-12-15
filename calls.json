@@ -1,32 +1,7 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
-  {
-   "id": "uk-fsp-xk",
-   "short": "UK peacebuilding Kosovo",
-   "name": "UK Foundations for Stability Programme: call for proposals in Kosovo",
-   "prog": "UK Government (FCDO)",
-   "funder": "gov",
-   "countries": [
-    "XK"
-   ],
-   "dates": [
-    "2026-12-14"
-   ],
-   "time": "17:00 CET",
-   "who": {
-    "ngo": "Lead (not-for-profit organisations, alone or in a consortium)"
-   },
-   "topics": [
-    "dem"
-   ],
-   "funds": "A two-year peacebuilding programme, mainly in Kosovo, on peaceful coexistence, dealing with the past and Kosovo–Serbia normalisation.",
-   "amount": "£2.7M to £3.25M in total (indicative)",
-   "note": "Only not-for-profit organisations can bid. Applications by email; the programme runs from January 2027 to March 2029.",
-   "link": "https://www.gov.uk/government/news/foundations-for-stability-programme-call-for-proposals-kosovo",
-   "src": "official"
-  },
   {
    "id": "tirana-green",
    "short": "Tirana green grants",
@@ -625,6 +600,33 @@
    "src": "official"
   },
   {
+   "id": "sm4d",
+   "short": "Sustainable Media for Democracy",
+   "name": "Sustainable Media for Democracy (SM4D): grants for local and public-interest media",
+   "prog": "Journalismfund Europe (with IMS and Reporters Without Borders; funded by the European Commission and Limelight Foundation)",
+   "funder": "fdn",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-02-11",
+    "2027-06-10"
+   ],
+   "time": "13:00 CET",
+   "amount": "€5,000 to €60,000 per outlet; €1,625,000 in total for about 45 outlets over two calls",
+   "who": {
+    "ngo": "Applies alone (non-profit newsrooms and community media)",
+    "sme": "Applies alone (local and regional media outlets)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Help for local, regional, community, investigative and public-interest media in \"news deserts\" or places where media pluralism is under strain, to work on innovation, business sustainability and audience engagement.",
+   "note": "Applicants must be an incorporated legal entity registered in Albania (or the EU or another listed country). Applications opened on 3 December 2026 through the Journalismfund online form, with a set budget template. Not open to Kosovo.",
+   "link": "https://grants.journalismfund.eu/en/sustainable-media-democracy",
+   "src": "official"
+  },
+  {
    "id": "em",
    "short": "Erasmus Mundus",
    "name": "Erasmus Mundus: joint master's and design measures",
@@ -673,6 +675,32 @@
    "needsAbroad": true,
    "link": "https://www.oph.fi/en/programmes/erasmus-global-mobility-higher-education-ka171-application-guidelines-2027",
    "src": "official"
+  },
+  {
+   "id": "cpaig-al",
+   "short": "US cultural property grants",
+   "name": "U.S. Cultural Property Agreement Implementation Grants (CPAIG) 2027",
+   "prog": "U.S. Department of State (through the U.S. Embassy in Tirana)",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-02-25"
+   ],
+   "amount": "US$25,000 to US$150,000 per award; about US$500,000 in total, pending availability of funds. No cost sharing is required",
+   "who": {
+    "ngo": "Lead (NGOs)",
+    "hei": "Lead (universities)",
+    "pub": "Lead (public bodies and institutions, where permitted)"
+   },
+   "topics": [
+    "cult"
+   ],
+   "funds": "Projects that protect cultural property from looting, theft, trafficking and other threats, including exchanges of experts. Projects last 12 to 60 months, starting from about September 2027.",
+   "note": "25 February 2027 is the final Grants.gov date: the U.S. Embassy in Tirana sets its own, earlier deadline, so contact the embassy before applying. Companies cannot apply. Applicants need a UEI number and SAM.gov registration. Not open to Kosovo.",
+   "link": "https://www.grants.gov/search-results-detail/364393",
+   "src": "check"
   },
   {
    "id": "cby",
