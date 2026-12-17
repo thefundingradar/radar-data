@@ -1,34 +1,7 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
-  {
-   "id": "tirana-green",
-   "short": "Tirana green grants",
-   "name": "Tirana Municipality: grants for green businesses (recycling, clean energy, less pollution, environmental education)",
-   "prog": "Tirana Municipality",
-   "funder": "nat",
-   "countries": [
-    "AL"
-   ],
-   "dates": [
-    "2026-12-16"
-   ],
-   "amount": "Up to 500,000 lekë for a new business idea; up to 1,500,000 lekë for an existing business. The municipality pays 80%; 25 million lekë in total",
-   "who": {
-    "sme": "Lead (small businesses with gross revenue up to 14 million lekë a year; sole traders need 18 months of activity. People with an idea for a green business can also apply)"
-   },
-   "topics": [
-    "biz",
-    "local"
-   ],
-   "funds": "Six-month projects on the circular economy and recycling, clean energy and energy efficiency, cutting pollution, and environmental education.",
-   "area": "Tirana municipality",
-   "areaOnly": true,
-   "note": "Applications go by email and as a paper file at the same time. Applicants must have no unpaid local taxes in Tirana. No closing time is given, so apply early.",
-   "link": "https://tirana.al/artikull/thirrje-per-aplikime-ne-programin-e-mbeshtetje-financiare-per-grante-per-zhvillim-te-qendrueshem-ne-fushat-e-riciklimitenergjise-se-paster-reduktimit-te-ndotjes-dhe-edukimit-mjedisor",
-   "src": "official"
-  },
   {
    "id": "sa-mmm",
    "short": "South Adriatic",
@@ -406,6 +379,34 @@
    "amount": "€50,000 to €100,000, up to 70% of costs",
    "note": "Expressions of interest are reviewed as they arrive, so apply early. More calls are planned from 2027 onwards.",
    "link": "https://www.helvetas.org/Publications-PDFs/Eastern-Europe-Caucasus/Kosovo/GPEK/Challenge-fund/English/Call%20for%20Proposals_GPEK.pdf",
+   "src": "official"
+  },
+  {
+   "id": "cah-call2",
+   "short": "Culture and Health grants",
+   "name": "CultureAndHealth Platform: European Call for Projects in Culture and Health #2",
+   "prog": "CultureAndHealth Platform (coordinated by Culture Action Europe; co-funded by the EU's Creative Europe programme)",
+   "funder": "eu",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-31"
+   ],
+   "time": "24:00 CET",
+   "amount": "€8,000 per project; eight grants in total",
+   "who": {
+    "ngo": "Lead (artist collectives) or partner (non-cultural organisations such as social NGOs and mental-health services)",
+    "pub": "Partner (for example hospitals or care homes)"
+   },
+   "topics": [
+    "cult",
+    "local"
+   ],
+   "funds": "Projects in which artists work with a health, care, education or social organisation to improve the health and wellbeing of people or communities, for example participatory art in care settings or youth mental-health programmes.",
+   "note": "Open to artists and artist collectives, who must live in the country of the project or a neighbouring eligible country. Two stages: an expression of interest with a draft idea and proof of contact with the non-cultural partner by 31 January 2027; shortlisted applicants send a full application, with a signed letter of intent from the partner, by 30 March 2027. Grants start from May or June 2027. Apply in English.",
+   "link": "https://www.cultureandhealth.eu/calls/european-call-for-projects-in-culture-and-health-2/",
    "src": "official"
   },
   {
@@ -1222,7 +1223,7 @@
     "XK"
    ],
    "expected": "Late 2026 or early 2027",
-   "expAt": "2026-12-20",
+   "expAt": "2027-01-15",
    "last": "Call approved in June 2026; workshops for applicants were held in late November 2026, but the call was not yet published when we checked",
    "amount": "€2.04M call budget",
    "who": {
@@ -1877,6 +1878,33 @@
    "funds": "State grants for competitiveness, innovation, crafts and women entrepreneurs. AIDA also lists other donors' calls on its Access to Finance platform.",
    "link": "https://aida-smefinance.gov.al/",
    "src": "check"
+  },
+  {
+   "id": "tirana-green",
+   "short": "Tirana green grants",
+   "name": "Tirana Municipality: grants for green businesses (recycling, clean energy, less pollution, environmental education)",
+   "prog": "Tirana Municipality",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "expected": "2027 (not announced yet)",
+   "expAt": "2027-06-30",
+   "last": "The 2026 call closed on 16 December 2026. The municipality has run green business grant calls several times since 2022",
+   "amount": "In 2026: up to 500,000 lekë for a new business idea and up to 1,500,000 lekë for an existing business; the municipality paid 80%, with 25 million lekë in total",
+   "who": {
+    "sme": "Lead (small businesses with gross revenue up to 14 million lekë a year; sole traders need 18 months of activity. People with an idea for a green business can also apply)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "Six-month projects on the circular economy and recycling, clean energy and energy efficiency, cutting pollution, and environmental education.",
+   "area": "Tirana municipality",
+   "areaOnly": true,
+   "note": "In 2026, applications went by email and as a paper file at the same time, and applicants needed to have no unpaid local taxes in Tirana. Watch the municipality's grants page for the next call.",
+   "link": "https://tirana.al/kategori/grante",
+   "src": "official"
   },
   {
    "id": "kiesa",
