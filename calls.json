@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -12,7 +12,7 @@
     "AL"
    ],
    "dates": [
-    "2026-12-19"
+    "2026-12-21"
    ],
    "time": "11:59 AM",
    "who": {
@@ -28,7 +28,7 @@
    "partners": "Up to 4 partners from at least two of Italy, Albania and Montenegro; at least one must be from Italy",
    "area": "All of Albania and Montenegro, plus Puglia and Molise in Italy",
    "needsAbroad": true,
-   "note": "The call text says it stays open for 90 calendar days from publication on 21 September 2026, until 11:59 AM of the 90th day. By that count the last day is 19 December 2026; some listings show 21 December. Check the date on the programme site and apply by 19 December to be safe.",
+   "note": "The programme's announcement gives 11:59 AM on 21 December 2026 as the deadline. The call text counts 90 days from publication on 21 September, which would end on 19 December, so apply as early as possible.",
    "link": "https://southadriatic.eu/",
    "src": "check"
   },
@@ -58,6 +58,33 @@
    "areaOnly": true,
    "note": "Run by the Ministry of Environment. One application per company, by email. One rule says the company must be \"established in 2025/2026\" in the park areas; ask the ministry whether older firms can apply. Questions by 7 December.",
    "link": "https://mjedisi.gov.al/en/newsroom/ministria-e-mjedisit-hap-thirrjen-publike-per-grante-per-nvm-te-ne-kuader-te-projektit-ascend/",
+   "src": "official"
+  },
+  {
+   "id": "tirana-culture",
+   "short": "Tirana culture and youth projects",
+   "name": "Tirana Municipality: support for artistic, cultural, youth, sports and tourism projects in 2027",
+   "prog": "Tirana Municipality",
+   "funder": "nat",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-01-05"
+   ],
+   "who": {
+    "ngo": "Lead (non-profit organisations)",
+    "sme": "Lead (other legal entities; check the document list)"
+   },
+   "topics": [
+    "cult",
+    "youth",
+    "local"
+   ],
+   "funds": "Financial support from Tirana Municipality for artistic, cultural, youth, sports and tourism projects, decided by the municipality's Artistic-Cultural Council.",
+   "area": "Tirana",
+   "note": "5 January 2027 is the deadline for the Council's first meeting of 2027; further meetings follow in July, September, November and December 2027. Individuals can also apply. Complete files go on paper to the municipality's Citizen Information Office, with the official forms linked on the page. The page gives no amounts.",
+   "link": "https://tirana.al/faqe/thirrje-per-aplikime",
    "src": "official"
   },
   {
@@ -327,7 +354,6 @@
    "amount": "Up to €127,500 per project (up to 100% funding)",
    "partners": "2 to 4 partners, including a public authority",
    "xk": "Kosovo is not on the EIT RIS list; check with EIT Culture & Creativity that Kosovo applicants are eligible.",
-   "note": "One part of the call page says 27 January; plan for 25 January.",
    "link": "https://eit-culture-creativity.eu/your-opportunities/calls-funding/resilience-roadmaps",
    "src": "official"
   },
@@ -343,7 +369,7 @@
    ],
    "dates": [
     "2027-01-27",
-    "2027-06-28"
+    "2027-05-28"
    ],
    "who": {
     "ngo": "Lead (applies directly)"
@@ -441,6 +467,64 @@
    "needsAbroad": true,
    "note": "Results are due on 30 April 2027. The fund's regular deadlines are 1 February, 1 June and 1 October. If the lead is from the Western Balkans, two Visegrad partners are enough when a second Western Balkan or Eastern Partnership partner joins. Overheads can be at most 15% of the grant. Consultations with the fund are possible up to 14 days before the deadline.",
    "link": "https://visegradfund.org/visegrad-plus-grants-apply",
+   "src": "official"
+  },
+  {
+   "id": "bc-creative-growth",
+   "short": "WB-UK Creative Growth",
+   "name": "British Council: WB-UK Creative Growth Programme grants",
+   "prog": "British Council",
+   "funder": "gov",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-02-01"
+   ],
+   "opens": "2026-12-16",
+   "time": "23:59 CET",
+   "amount": "Up to £50,000 per project; £300,000 in total, likely six grants (about one for each Western Balkan country)",
+   "who": {
+    "ngo": "Lead (organisations that represent, network or support a creative sector, such as film centres, fashion councils, gaming associations, creative hubs, or the creative sector of a city or region)",
+    "hei": "Lead (universities and colleges)"
+   },
+   "topics": [
+    "cult",
+    "biz",
+    "edu"
+   ],
+   "funds": "Projects that grow the creative economy in the Western Balkans and link it with the UK creative industries: skills, business-to-business partnerships and knowledge exchange, or evidence and policy work. Projects run from March to December 2027.",
+   "partners": "At least two partners, including at least one from the UK; the Western Balkan partner is expected to lead",
+   "needsAbroad": true,
+   "note": "Individuals cannot apply. Core staff salaries, running costs and overheads are not eligible, and proposals should include as much of the partners' own contribution as possible. Apply by email with the application form. An online information session takes place on 11 January 2027 at 11:00 CET. The same call covers all six Western Balkan countries; the link goes to the British Council page for Bosnia and Herzegovina.",
+   "link": "https://www.britishcouncil.ba/en/programmes/arts/wb-uk-creative-growth-programme",
+   "src": "official"
+  },
+  {
+   "id": "traduki",
+   "short": "TRADUKI translation grants",
+   "name": "TRADUKI: translation grants for publishers (German, Albanian and other South-East European languages)",
+   "prog": "TRADUKI literary network",
+   "funder": "gov",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-02-01",
+    "2027-09-01"
+   ],
+   "opens": "2026-12-01",
+   "amount": "Up to €8,000 per book, covering the licence fee and the translation fee",
+   "who": {
+    "sme": "Applies alone (professional, experienced publishers)"
+   },
+   "topics": [
+    "cult"
+   ],
+   "funds": "Translations of literary books from German into Albanian and other languages of the region (and the other way), between the languages of the region, and of Swiss authors who write in Italian, French or Romansh.",
+   "note": "The book must be translated directly from the original language. A publisher can send up to 3 applications per jury round, only through the TRADUKI online application system. Deadlines are 1 February and 1 September each year; no closing time is given. Kosovo is not named in the guidelines, so publishers in Kosovo should ask TRADUKI first.",
+   "link": "https://traduki.eu/grants",
    "src": "official"
   },
   {
@@ -1714,7 +1798,7 @@
    ],
    "expected": "Spring 2027",
    "expAt": "2027-04-01",
-   "last": "The 2026 call opened on 31 March 2026 and closed on 29 May 2026",
+   "last": "The 2026 call ran from 31 March to 29 May 2026; 35 activities were approved in December 2026. The CEI plans a Special Window Call for activities that launch its new Plan of Action 2027–2030 (no date yet)",
    "who": {
     "ngo": "Lead or partner (NGOs and CSOs)",
     "pub": "Lead or partner (public bodies)",
