@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -85,6 +85,32 @@
    "area": "Tirana",
    "note": "5 January 2027 is the deadline for the Council's first meeting of 2027; further meetings follow in July, September, November and December 2027. Individuals can also apply. Complete files go on paper to the municipality's Citizen Information Office, with the official forms linked on the page. The page gives no amounts.",
    "link": "https://tirana.al/faqe/thirrje-per-aplikime",
+   "src": "official"
+  },
+  {
+   "id": "unicef-al-cfei",
+   "short": "UNICEF partner call",
+   "name": "UNICEF Albania: call for expressions of interest from CSOs for the Country Programme 2027–2031",
+   "prog": "UNICEF Albania",
+   "funder": "un",
+   "countries": [
+    "AL"
+   ],
+   "dates": [
+    "2027-01-05"
+   ],
+   "opens": "2026-12-01",
+   "who": {
+    "ngo": "Applies alone (CSOs registered in Albania and in the UN Partner Portal)"
+   },
+   "topics": [
+    "edu",
+    "youth",
+    "local"
+   ],
+   "funds": "Pre-selection of civil society partners for UNICEF's 2027–2031 country programme in Albania: cross-sectoral work, education, livelihoods, social policy and advocacy, and child protection.",
+   "note": "Not a grant call: being pre-selected does not guarantee funding or a partnership. Send a concept note in English, without a budget and linked to one programme output, plus short CVs, the registration document and a partner declaration, only through the UN Partner Portal. Up to three concept notes per organisation. No closing time is given.",
+   "link": "https://www.unicef.org/albania/media/9896/file",
    "src": "official"
   },
   {
@@ -232,6 +258,33 @@
    "src": "official"
   },
   {
+   "id": "digital-spark",
+   "short": "Digital Spark small grants",
+   "name": "Digital Spark 2.0 (2027): small grants for digital democracy",
+   "prog": "Digital Democracy Initiative, Regional Support Mechanism for Eastern Europe and Central Asia (Metamorphosis Foundation with CIVICUS)",
+   "funder": "fdn",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-18"
+   ],
+   "opens": "2026-12-18",
+   "time": "15:00 CET",
+   "amount": "Up to US$4,000 per grant; up to 29 grants",
+   "who": {
+    "ngo": "Applies alone (registered non-profit CSOs, informal groups and individual activists that work with or represent women, youth, LGBTQI+, rural or other marginalised groups)"
+   },
+   "topics": [
+    "dem"
+   ],
+   "funds": "Four-month actions with a clear digital part on digital rights, media integrity, civic participation or human rights, running from 15 February to 15 June 2027.",
+   "note": "One application per applicant; those who received a Digital Spark grant in 2026 cannot apply. Purely academic or commercial projects are not eligible. Apply in English by email, with the annexes listed in the guidelines and a budget in US dollars. Questions can be sent by email until 29 December 2026, 12:00 CET. Also open to other Western Balkan, Eastern European and Central Asian countries.",
+   "link": "https://metamorphosis.org.mk/en/digital-spark-2-0-2027-call-for-grants/",
+   "src": "official"
+  },
+  {
    "id": "eic-acc",
    "short": "EIC Accelerator",
    "name": "EIC Accelerator",
@@ -257,7 +310,8 @@
    "funds": "Breakthrough innovations close to market (TRL 6 to 8). A short proposal can be sent any time before the full proposal.",
    "amount": "Grant up to €2.5M, plus optional equity of €1M to €10M",
    "link": "https://eic.ec.europa.eu/eic-accelerator_en",
-   "src": "official"
+   "src": "official",
+   "note": "In November 2026 the EU set aside €20M from IPA III for companies from the Western Balkans: proposals that meet the quality bar but miss out for lack of budget may still be funded."
   },
   {
    "id": "eitcc-cpd",
@@ -1033,7 +1087,8 @@
    "funds": "Helps early deep-tech companies in Widening countries become investor-ready.",
    "amount": "€500,000 to €1M per company (70% of costs)",
    "link": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pre-accelerator_en",
-   "src": "official"
+   "src": "official",
+   "note": "The EU has set aside €10M from IPA III for companies from the Western Balkans in this call."
   },
   {
    "id": "culture",
@@ -1270,10 +1325,10 @@
     "local"
    ],
    "funds": "Quick, small grants for civil society to act on urgent issues, plus help for Kosovo NGOs to join international networks and events.",
-   "amount": "Urgent grants up to €3,000 (an older FAQ says up to €5,000); up to €1,000 for networking or for representation at events abroad",
-   "note": "No deadline. Apply online in Albanian, Serbian or English. Check the current amount on the call page.",
-   "link": "https://kcsfoundation.org/en/grants/",
-   "src": "check"
+   "amount": "Urgent grants up to €3,000; up to €1,000 for networking or for representation at events abroad",
+   "note": "No deadline. Apply online in Albanian, Serbian or English.",
+   "link": "https://kcsfoundation.org/en/open-call/urgent-grants/",
+   "src": "official"
   },
   {
    "id": "civic-emergency",
