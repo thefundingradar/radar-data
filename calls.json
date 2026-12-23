@@ -1,37 +1,7 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
-  {
-   "id": "sa-mmm",
-   "short": "South Adriatic",
-   "name": "Interreg IPA South Adriatic: small-scale capitalisation projects (MMM)",
-   "prog": "Interreg",
-   "funder": "eu",
-   "countries": [
-    "AL"
-   ],
-   "dates": [
-    "2026-12-21"
-   ],
-   "time": "11:59 AM",
-   "who": {
-    "ngo": "Lead or partner (non-profits active for at least 12 months)",
-    "pub": "Lead or partner",
-    "hei": "Lead or partner (public universities)"
-   },
-   "topics": [
-    "local"
-   ],
-   "funds": "Sustainable-tourism projects that reuse a result from another Mediterranean Interreg programme.",
-   "amount": "Up to €200,000 per project; €1.03M call budget. Albanian partners cover 15% of their costs",
-   "partners": "Up to 4 partners from at least two of Italy, Albania and Montenegro; at least one must be from Italy",
-   "area": "All of Albania and Montenegro, plus Puglia and Molise in Italy",
-   "needsAbroad": true,
-   "note": "The programme's announcement gives 11:59 AM on 21 December 2026 as the deadline. The call text counts 90 days from publication on 21 September, which would end on 19 December, so apply as early as possible.",
-   "link": "https://southadriatic.eu/",
-   "src": "check"
-  },
   {
    "id": "ascend-al",
    "short": "ASCEND tourism grants",
@@ -226,6 +196,35 @@
    "funds": "A support programme for New European Bauhaus start-ups: mentoring plus a grant for travel, events and outreach.",
    "note": "Start-ups must have raised no more than €1M, founders must own over 50% of shares, and they must agree to sign a SAFE (simple agreement for future equity) with an EIT KIC. The call page says 17:00 CEST and the guide 17:00 CET; plan for CET.",
    "link": "https://neb.eitcommunity.eu/catalyse-neb-2027/",
+   "src": "official"
+  },
+  {
+   "id": "undp-wistem",
+   "short": "Women in STEM grants",
+   "name": "EU4 Gender Equality (UNDP): Women in STEM grants for mentorship and awareness",
+   "prog": "EU4 Gender Equality regional programme, implemented by UNDP and funded by the EU",
+   "funder": "un",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-17"
+   ],
+   "opens": "2026-12-17",
+   "time": "17:00 CET",
+   "amount": "Lot 1 (mentorship): €20,000 to €45,000 per grant; Lot 2 (awareness): €15,000 to €25,000 per grant; €240,000 in total",
+   "who": {
+    "ngo": "Lead (registered non-profit NGOs, foundations, associations, training centres and non-governmental academic or research institutions); consortia allowed"
+   },
+   "topics": [
+    "edu",
+    "res"
+   ],
+   "funds": "Mentorship programmes that pair women in or entering STEM with experienced mentors (Lot 1), and awareness campaigns, role-model stories, events and outreach in schools and universities (Lot 2).",
+   "partners": "Each applicant must involve women from the Regional Women in STEM Network who hold its certificate: at least two from its own economy and at least two from two other Western Balkan economies",
+   "note": "One grant per organisation. Apply by email, one email per application, with the package listed in the call. Network members who lack a certificate can request one until 31 December 2026, and questions can be sent until the same date. Also open to Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia.",
+   "link": "https://www.undp.org/montenegro/news/call-proposals-women-stem-grants",
    "src": "official"
   },
   {
