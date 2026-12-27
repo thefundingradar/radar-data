@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-27",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -1433,6 +1433,30 @@
    "src": "official"
   },
   {
+   "id": "ipard-al",
+   "short": "IPARD III farm grants",
+   "name": "IPARD III Albania: EU grants for farmers and agri-food businesses",
+   "prog": "IPA III rural development (IPARD III), run by the Agency for Agriculture and Rural Development (AZHBR)",
+   "funder": "eu",
+   "countries": [
+    "AL"
+   ],
+   "expected": "2027 (no date yet)",
+   "expAt": "2027-06-30",
+   "last": "IPARD calls in Albania have been on hold for about three years. In December 2026 the government announced the conditional accreditation of IPARD III",
+   "who": {
+    "sme": "Lead (farmers and agri-food businesses; check each measure)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "Investments in farms (for example machinery, greenhouses and livestock buildings), in processing and marketing of food products, and in farm diversification such as agritourism, beekeeping and crafts.",
+   "note": "The European Commission said in December 2026 that calls can open only once Albania meets the remaining conditions, and no date has been set. Calls will be announced by AZHBR.",
+   "link": "https://azhbr.gov.al/",
+   "src": "check"
+  },
+  {
    "id": "eit-jump",
    "short": "EIT Jumpstarter",
    "name": "EIT Jumpstarter: training and prizes for early-stage innovators",
@@ -1513,8 +1537,8 @@
    ],
    "expected": "Early 2027 (about three rounds a year)",
    "expAt": "2027-02-20",
-   "last": "Three rounds ran in 2026; the first closed on 5 March 2026",
-   "amount": "Up to €6,000",
+   "last": "Three rounds ran in 2026; the first closed on 5 March 2026 and the last on 15 September 2026",
+   "amount": "Up to €6,000 for small actions; up to €60,000 for small cultural projects, with at least 20% from the organisation's own resources",
    "who": {
     "ngo": "Lead (local organisations)"
    },
