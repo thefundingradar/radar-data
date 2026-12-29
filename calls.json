@@ -1,35 +1,7 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
-  {
-   "id": "ascend-al",
-   "short": "ASCEND tourism grants",
-   "name": "ASCEND: grants for adventure-tourism SMEs in Albanian protected areas",
-   "prog": "EU-funded project (Interreg IPA South Adriatic)",
-   "funder": "eu",
-   "countries": [
-    "AL"
-   ],
-   "dates": [
-    "2026-12-28"
-   ],
-   "time": "16:30 Tirana time",
-   "amount": "Up to €10,000 per company (up to 100% of costs, reimbursed after spending); €80,000 in total",
-   "who": {
-    "sme": "Lead (micro, small and medium enterprises registered with QKB in adventure tourism)"
-   },
-   "topics": [
-    "biz",
-    "local"
-   ],
-   "funds": "New or better adventure-tourism products, services and routes in national parks and protected areas, with particular attention to the new Vjosa River national park.",
-   "area": "National parks and protected areas of Albania",
-   "areaOnly": true,
-   "note": "Run by the Ministry of Environment. One application per company, by email. One rule says the company must be \"established in 2025/2026\" in the park areas; ask the ministry whether older firms can apply. Questions by 7 December.",
-   "link": "https://mjedisi.gov.al/en/newsroom/ministria-e-mjedisit-hap-thirrjen-publike-per-grante-per-nvm-te-ne-kuader-te-projektit-ascend/",
-   "src": "official"
-  },
   {
    "id": "tirana-culture",
    "short": "Tirana culture and youth projects",
@@ -94,10 +66,12 @@
     "XK"
    ],
    "dates": [
-    "2027-01-11",
+    "2027-01-25",
     "2027-04-12",
     "2027-08-30",
-    "2027-11-15"
+    "2027-11-15",
+    "2028-01-10",
+    "2028-03-13"
    ],
    "time": "17:00 CET",
    "amount": "Up to €2.5M per company",
@@ -108,7 +82,7 @@
     "biz"
    ],
    "funds": "EIT Urban Mobility joins funding rounds alongside venture capital or other private investors. Start-ups need a prototype, pilot or MVP.",
-   "note": "The pre-money valuation must be €50M or less and founders or the executive team must jointly hold over 40% of shares. EIT Urban Mobility does not lead rounds. Check the call manual for the form of support. A start-up can apply to at most two cut-offs in a row.",
+   "note": "The pre-money valuation must be €50M or less and founders or the executive team must jointly hold over 40% of shares. EIT Urban Mobility does not lead rounds. Check the call manual for the form of support. A start-up can apply to at most two cut-offs in a row. The January 2027 cut-off was moved from 11 to 25 January.",
    "link": "https://www.eiturbanmobility.eu/call-for-proposals/financial-support-to-startups-open-call-3/",
    "src": "official"
   },
