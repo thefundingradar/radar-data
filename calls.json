@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -1973,25 +1973,26 @@
   {
    "id": "i4a",
    "short": "Innovation4Albania",
-   "name": "Innovation4Albania Grant: start-ups and support organisations",
+   "name": "Innovation4Albania Grant 2027: grants for start-ups and young innovators",
    "prog": "Ministry of Economy and Innovation, Albania",
    "funder": "nat",
    "countries": [
     "AL"
    ],
-   "expected": "Early 2027 (not announced yet)",
-   "expAt": "2027-02-20",
-   "last": "Grant 2026 opened on 17 February 2026 and received a record 1,219 applications",
-   "amount": "In 2026: up to 1.5 million lekë (early stage), 4.5 million (validation) or 9 million (growth) per start-up, and up to 13 million lekë for support organisations; the grant covers 75% to 100% of costs",
+   "dates": [
+    "2027-02-10"
+   ],
+   "opens": "2026-12-30",
+   "amount": "Up to 1.5 million lekë for an idea (100% funded), 4.5 million lekë to finish or improve a product (85%) or 9 million lekë to grow or expand abroad (75%); about €6M in 2027",
    "who": {
-    "sme": "Lead (start-ups, incubators and accelerators; individuals can apply at the early stage)",
-    "hei": "Lead (universities, as support organisations)"
+    "sme": "Lead (young people with an idea, and registered start-ups for lots 2 and 3; check the limit on years of activity)"
    },
    "topics": [
     "biz"
    ],
-   "funds": "Grants for start-ups at early and growth stage, and for the organisations that support them. Green and digital ideas had priority in 2026.",
-   "link": "https://mia.gov.al/?p=26508",
+   "funds": "Grants in three lots: young people with an idea and no company yet, registered start-ups finishing or improving a product, and start-ups with a product on the market that want to grow or expand abroad. A separate window is planned for deep-tech companies.",
+   "note": "Apply through e-Albania. Most media reports give 10 February 2027 as the deadline, but one says 28 February, so confirm the date in the official call. The official call rules were not yet online when we checked. The 2026 round had a separate category for support organisations; reports on 2027 do not mention it.",
+   "link": "https://rtsh.al/ibrahimaj-12-milione-euro-per-startup-et-ne-2026-2027-hapet-thirrja-e-re-per-financim/",
    "src": "check"
   },
   {
