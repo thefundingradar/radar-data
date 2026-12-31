@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Curated calls (EU, embassies, foundations, UN, national). Dates checked against official pages; always confirm in the call documents.",
  "calls": [
   {
@@ -463,6 +463,37 @@
    "src": "official"
   },
   {
+   "id": "wbceh-plastic",
+   "short": "Plastic prevention grants",
+   "name": "Western Balkans Circular Economy Hub: grants for innovative approaches to plastic waste prevention",
+   "prog": "Western Balkans Circular Economy Hub (run by IECE with GIZ, on behalf of the German Government, under the Regional Climate Partnership between Germany and the Western Balkans)",
+   "funder": "gov",
+   "countries": [
+    "AL",
+    "XK"
+   ],
+   "dates": [
+    "2027-01-31",
+    "2027-02-28"
+   ],
+   "opens": "2026-12-04",
+   "time": "23:59 CET",
+   "amount": "€10,000 to €15,000 per grant, covering 100% of eligible costs (no own contribution); 15 grants in total",
+   "who": {
+    "sme": "Applies alone (companies, including sole proprietors and social enterprises registered as companies, active for at least 12 months)",
+    "ngo": "Applies alone (registered NGOs active for at least 12 months)",
+    "pub": "Partner only (public institutions, municipalities and public enterprises cannot apply)"
+   },
+   "topics": [
+    "biz",
+    "local"
+   ],
+   "funds": "Practical solutions that prevent plastic waste, such as reuse, refill and deposit-return systems, redesign of products or packaging, package-free selling, circular business models (rental, repair, take-back) and low-plastic events. Research, awareness-raising or clean-ups alone are not funded, and recycling scores lower.",
+   "note": "Applications are assessed in three rounds (22 December 2026, 31 January and 28 February 2027), and the call closes early if all 15 grants are given, so apply early. One application per organisation, in English, by email with the forms listed in the guidelines. Solutions run for 12 months, with mentoring. Partnerships with businesses, NGOs or municipalities earn extra points. Questions can be sent until 20 February 2027. Also open to Bosnia and Herzegovina, Montenegro, North Macedonia and Serbia.",
+   "link": "https://iege.edu.mk/open-funding-call-innovative-approaches-to-plastic-waste-prevention-in-the-western-balkans-2/",
+   "src": "official"
+  },
+  {
    "id": "v4plus",
    "short": "Visegrad+",
    "name": "Visegrad+ Grants",
@@ -813,6 +844,37 @@
    "note": "25 February 2027 is the final Grants.gov date: the U.S. Embassy in Tirana sets its own, earlier deadline, so contact the embassy before applying. Companies cannot apply. Applicants need a UEI number and SAM.gov registration. Not open to Kosovo.",
    "link": "https://www.grants.gov/search-results-detail/364393",
    "src": "check"
+  },
+  {
+   "id": "esf-si-sports",
+   "short": "Sport and culture for children in need",
+   "name": "ESF+ Social Innovation+: innovative solutions for offering children in need access to sports or culture",
+   "prog": "ESF+ Social Innovation+ initiative (European Competence Centre for Social Innovation)",
+   "funder": "eu",
+   "countries": [
+    "XK"
+   ],
+   "dates": [
+    "2027-03-01"
+   ],
+   "opens": "2026-12-16",
+   "time": "17:00 CET",
+   "amount": "€200,000 to €800,000 per project (lump sum, at most 90% of the budget); €12M in total",
+   "who": {
+    "ngo": "Co-applicant (NGOs, sport clubs, cultural organisations, social service providers)",
+    "pub": "Co-applicant (public bodies and school authorities)"
+   },
+   "topics": [
+    "youth",
+    "cult",
+    "local"
+   ],
+   "funds": "Cross-border projects that let children at risk of poverty or social exclusion take part in sport or cultural activities for at least six months, by removing barriers such as cost, transport or cultural obstacles.",
+   "partners": "A coordinator from an EU Member State plus at least one co-applicant from another eligible country",
+   "needsAbroad": true,
+   "note": "Activities aimed mainly at all children, rather than children in need, are out of scope. At least 10% of the budget must come from non-EU sources. Apply online through the eSInnis portal. Albania is not on the list of eligible countries.",
+   "link": "https://socialinnovationplus.eu/call/esf-si-2026-sports-culture-01/",
+   "src": "official"
   },
   {
    "id": "cby",
